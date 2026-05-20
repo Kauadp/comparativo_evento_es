@@ -1,0 +1,515 @@
+evento;stand;area_m2;expositor;receita_realizada;receita_prevista;cidade;segmento;target_realizado;pct_comissao;possui_comissao;recorrente;vendedor;pgto_a_vista;pgto_parcelado;obs_pagamento;contrato
+maio_25;D02;18.0;HAUS ;8640.0;8640.0;NÃO INFORMADA;Acessórios e Joias;;0.0;False;RECORRENTE;AMANDA;False;True;10% de entrada e o restante no Cartão de crédito [ 6x ];ASSINADO
+maio_25;A01;12.0;MODATIVA MULTIMARCAS;5256.0;5256.0;VILA VELHA;Acessórios e Joias;;1.2;True;RECORRENTE;AMANDA;False;True;Até 31/10 - 10% entrada;ASSINADO
+maio_25;A34;12.0;MAIS SABOR DOCES CASEIROS;5760.0;5760.0;VILA VELHA;Acessórios e Joias;;0.0;False;RECORRENTE;AMANDA;False;True;10% de entrada e o restante no Cartão de crédito [ 6x ];ASSINADO
+maio_25;B09;15.0;LOHAN PERFUMES;7200.0;7200.0;ALEGRE;Acessórios e Joias;;0.0;False;RECORRENTE;AMANDA;False;True;10% de entrada e o restante no Cartão de crédito [ 6x ];ASSINADO
+maio_25;C27;16.0;ALPHA MODA MASCULINA;7680.0;7680.0;RIO NOVO DO SUL;Acessórios e Joias;;0.0;False;RECORRENTE;AMANDA;False;True;Até 31/10 - 10% entrada;ASSINADO
+maio_25;C39;16.0;NANA KIDS;7008.0;7008.0;GUARAPARI;Acessórios e Joias;;0.0;False;RECORRENTE;AMANDA;False;True;10% de entrada e o restante no Cartão de crédito [ 6x ];ASSINADO
+maio_25;C48;16.0;DONNA BIJU;7680.0;7680.0;VITORIA;Acessórios e Joias;;0.0;False;RECORRENTE;AMANDA;False;True;10% de entrada e o restante no Cartão de crédito [ 6x ];ASSINADO
+maio_25;P06;24.0;PRISCILA KADOCHI ;12672.0;12672.0;CARIACICA;Acessórios e Joias;;0.0;False;RECORRENTE;AMANDA;True;True;R$1.200,00 de entrada NO PIX e o restante parcelado 3x de R$3.600,00 NO BOLETO;ASSINADO
+maio_25;G09;30.0;DCONCEPET;14400.0;14400.0;VILA VELHA;Acessórios e Joias;;0.0;False;RECORRENTE;AMANDA;False;True;SEBRAE EM 10X NO CARTÃO SEM ENTRADA;ASSINADO
+maio_25;C35;16.0;PRISON;7680.0;7680.0;SERRA;Acessórios e Joias;;0.0;False;RECORRENTE;PRISCILA;False;True;10% de entrada e o restante no Cartão de crédito [ 6x ];ASSINADO
+maio_25;E29;20.0;VICAH;9600.0;9600.0;NÃO INFORMADA;Outros;;0.0;False;RECORRENTE;AMANDA;False;True;10% de entrada e o restante no Cartão de crédito [ 6x ];ASSINADO
+maio_25;K03;24.0;SNAP BOARD ;11520.0;11520.0;VITORIA;Esporte e Lazer;;0.0;False;RECORRENTE;AMANDA;True;True;8X NO PIX DE 3600;ASSINADO
+maio_25;P15 + E21 (L03);50.0;LOS COMPADRES;15000.0;25440.0;VILA VELHA;Esporte e Lazer;;0.0;False;NOVO;PRISCILA;False;True;comissao -  6x Sem entrada. ;ASSINADO
+maio_25;C05;16.0;UNIVERSO MASCULINO;7680.0;7680.0;BELO HORIZONTE;Calçados;;0.0;False;NOVO;PRISCILA;True;False;PIX COM 5% DE DESCONTO;ASSINADO
+maio_25;A17 + A25 (H12);24.0;SHOWROOM LARISSA MAZZONI;11016.0;11016.0;VITORIA;Calçados;;0.0;False;RECORRENTE;AMANDA;True;True;Comissão mais pagamentoAté o dia 26/05/2025 via Boleto ou PIX.;ASSINADO
+maio_25;EX06 ;;HIGH (Meu Exagerado);0.0;0.0;BARRA DE SAO FRANCISCO;Calçados;;0.0;False;RECORRENTE;AMANDA/PRISCILA (20 MTS);False;True;10% de entrada e o restante no Cartão de crédito [ 6x ];ASSINADO
+maio_25;E03 + E04;40.0;LA DORA;19200.0;19200.0;VITORIA;Calçados;;0.0;False;RECORRENTE;AMANDA;False;True;SEBRAE EM 10X NO CARTÃO SEM ENTRADA;ASSINADO
+maio_25;H04;45.0;EVIDENCE BOUTIQUE;21600.0;21600.0;CACHOEIRO DE ITAPEMIRIM;Calçados;;0.0;False;RECORRENTE;AMANDA;False;True;10% DE ENTRADA - RESTANTE EM BOLETO DIA 15/04;ASSINADO
+maio_25;C13;16.0;CANAL STYLE ;7680.0;7680.0;IUNA;Moda e Vestuário;;0.0;False;RECORRENTE;AMANDA;False;True;10% de entrada e o restante no Cartão de crédito [ 6x ];ASSINADO
+maio_25;K05 + A35 + A36 + A37 + C59 + K04 (H33);104.0;TOQUE DE ACONCHEGO;20000.0;49920.0;CARIACICA;Moda e Vestuário;;0.0;False;RECORRENTE;AMANDA;False;True;10% de entrada e o restante no Cartão de crédito [ 6x ];ASSINADO
+maio_25;E06;20.0;IZAURA;9600.0;9600.0;VILA VELHA;Casa e Decoração;;0.0;False;RECORRENTE;AMANDA;False;True;SEBRAE EM 10X NO CARTÃO SEM ENTRADA;ASSINADO
+maio_25;K02;24.0;NEW GRIFF STORES;10512.0;10512.0;SERRA;Casa e Decoração;;0.0;False;RECORRENTE;AMANDA;False;True;10% de entrada e o restante no Cartão de crédito [ 6x ];ASSINADO
+maio_25;EX02  ;;MAGIA DO MAR ;15000.0;16400.0;VILA VELHA;Casa e Decoração;;0.0;False;NOVO;PRISCILA;False;True;Mínimo garantido pago em 10x no cartão e 10% de comissão;ASSINADO
+maio_25;A30;12.0;MAGAZINE INFANTIL;5760.0;5760.0;VILA VELHA;Outros;;0.0;False;RECORRENTE;AMANDA;True;False;À vista 5% de desconto - Pix;ASSINADO
+maio_25;EX26 + EX27 (EX26);32.0;KINGS SNEAKERS;20032.0;20032.0;SERRA;Outros;;0.0;False;RECORRENTE;AMANDA;False;True;Até 31/10 - 10% entrada;ASSINADO
+maio_25;H01;79.0;MARCI & ALMA;37920.0;37920.0;SERRA;Outros;;0.0;False;RECORRENTE;AMANDA;False;True;10% de entrada e o restante no Cartão de crédito [ 6x ];ASSINADO
+maio_25;EX05 ;45.0;ISADORA DUNCAN (procuração) (N tem desc a vista);19985.0;19985.0;CARIACICA;Beleza e Saúde;;0.0;False;RECORRENTE;AMANDA;False;False;Minimo garantido de 80 mill mais comissão;ASSINADO
+maio_25;EX21;30.0;RAIZES;17130.0;17130.0;CARIACICA;Casa e Decoração;;0.0;False;RECORRENTE;AMANDA;False;True;Até 31/10 - 10% entrada;ASSINADO
+maio_25;A31 ;12.0;ARCO ÍRIS;5760.0;5760.0;SERRA;Moda e Vestuário;;0.0;False;RECORRENTE;AMANDA;False;True;10% de entrada e o restante no Cartão de crédito [ 6x ];ASSINADO
+maio_25;B08;15.0;PIJAMA MOMENTOS;7200.0;7200.0;VILA VELHA;Outros;;0.0;False;RECORRENTE;AMANDA;False;True;10% de entrada e o restante no Cartão de crédito [ 6x ];ASSINADO
+maio_25;E02 ;20.0;DRICA MORENA;9600.0;9600.0;VITORIA;Outros;;0.0;False;RECORRENTE;AMANDA;False;True;SEBRAE EM 10X NO CARTÃO SEM ENTRADA;ASSINADO
+maio_25;F04-F07-P13-P14 (H26);100.0;PRIVILEGE COLCHÕES;46000.0;46000.0;SERRA;Outros;;0.0;False;RECORRENTE;AMANDA;False;True;10% de entrada e o restante no Cartão de crédito [ 6x ];ASSINADO
+maio_25;C50;16.0;MESTRE DOS SUPLEMENTOS;7680.0;7680.0;NOVA FRIBURGO;Acessórios e Joias;;0.0;False;NOVO;AMANDA;False;True;10% de entrada e o restante no Cartão de crédito [ 6x ];ASSINADO
+maio_25;P01;16.0;VIDA BELLA;7712.0;7712.0;VITORIA;Beleza e Saúde;;0.0;False;RECORRENTE;AMANDA;False;True;10% de entrada e o restante no Cartão de crédito [ 6x ];ASSINADO
+maio_25;A06;12.0;MAVER MODAS;5256.0;5256.0;CARIACICA;Moda e Vestuário;;0.0;False;RECORRENTE;AMANDA;False;True;Até 31/10 - 10% entrada;ASSINADO
+maio_25;A09;12.0;LOJINHA DA LIVIA;5760.0;5760.0;CARIACICA;Moda e Vestuário;;0.0;False;RECORRENTE;AMANDA;False;True;10% de entrada e o restante no Cartão de crédito [ 6x ];ASSINADO
+maio_25;A16;12.0;RENDA-SE LINGERIE;5760.0;5760.0;CARIACICA;Moda e Vestuário;;0.0;False;RECORRENTE;AMANDA;False;True;SEBRAE EM 10X NO CARTÃO SEM ENTRADA;ASSINADO
+maio_25;A26;12.0;MARIA GABI;5760.0;5760.0;GOVERNADOR VALADARES;Moda e Vestuário;;0.0;False;RECORRENTE;AMANDA;False;True;Até 31/10 - 10% entrada;ASSINADO
+maio_25;A32;12.0;COUNTRY VILLE;5760.0;5760.0;SERRA;Moda e Vestuário;;0.0;False;RECORRENTE;AMANDA;False;True;10% de entrada e o restante no Cartão de crédito [ 6x ];ASSINADO
+maio_25;A33;12.0;2B MODA ÍNTIMA;5760.0;5760.0;CARIACICA;Moda e Vestuário;;0.0;False;RECORRENTE;AMANDA;False;True;10% de entrada e o restante no Cartão de crédito [ 6x ];ASSINADO
+maio_25;B01;15.0;TURMALINA;7200.0;7200.0;GUARAPARI;Moda e Vestuário;;0.0;False;NOVO;PRISCILA;False;True;10% DE SINAL E O RESTANTE EM 6X NO CARTÃO ;ASSINADO
+maio_25;C04;16.0;LOTUS FITWEAR;7680.0;7680.0;VILA VELHA;Moda e Vestuário;;0.0;False;NOVO;PRISCILA;False;True;10% DE SINAL E O RESTANTE EM 6X NO CARTÃO ;ASSINADO
+maio_25;C12;16.0;PIMENTA CHEIRO FITNESS;7008.0;7008.0;VILA VELHA;Moda e Vestuário;;0.0;False;RECORRENTE;AMANDA;False;True;Até 31/10 - 10% entrada;ASSINADO
+maio_25;C31;16.0;ARRIVATA;7680.0;7680.0;NÃO INFORMADA;Moda e Vestuário;;0.0;False;RECORRENTE;AMANDA;False;True;SEBRAE EM 10X NO CARTÃO SEM ENTRADA;ASSINADO
+maio_25;EX32;16.0;HACK MULTIMARCAS;10016.0;10016.0;SAO JOAO DE MERITI;Moda e Vestuário;;0.0;False;RECORRENTE;AMANDA;False;True;Até 31/10 - 10% entrada;ASSINADO
+maio_25;EX33;16.0;TT LOVE LINGERIE;10016.0;10016.0;VILA VELHA;Moda e Vestuário;;0.0;False;RECORRENTE;AMANDA;False;True;Até 31/10 - 10% entrada;ASSINADO
+maio_25;EX34;16.0;PAPEL E CIA;10016.0;10016.0;SAO PAULO;Moda e Vestuário;;0.0;False;NOVO;PRISCILA;False;True;10% de entrada e o restante no Cartão de crédito [ 6x ];ASSINADO
+maio_25;E08;20.0;ANOMALYA;9600.0;9600.0;VILA VELHA;Moda e Vestuário;;0.0;False;RECORRENTE;AMANDA;False;True;SEBRAE EM 10X NO CARTÃO SEM ENTRADA;ASSINADO
+maio_25;E11;20.0;KIDS UP;9600.0;9600.0;VILA VELHA;Moda e Vestuário;;0.0;False;RECORRENTE;AMANDA;True;False;À vista 5% de desconto - Pix;ASSINADO
+maio_25;E12;20.0;SUAVE ELEGÂNCIA;8760.0;8760.0;VITORIA;Moda e Vestuário;;0.0;False;RECORRENTE;AMANDA;False;True;SEBRAE EM 10X NO CARTÃO SEM ENTRADA;ASSINADO
+maio_25;E13;20.0;AMAR BEACHWEAR;9600.0;9600.0;COLATINA;Moda e Vestuário;;0.0;False;RECORRENTE;AMANDA;False;True;10% de entrada e o restante no Cartão de crédito [ 6x ];ASSINADO
+maio_25;E16;20.0;CIRANDA BABY;9600.0;9600.0;NÃO INFORMADA;Moda e Vestuário;;0.0;False;RECORRENTE;AMANDA;False;True;Até 31/10 - 10% entrada;ASSINADO
+maio_25;E19;20.0;CALÊNDULA MODA ÍNTIMA;9600.0;9600.0;SERRA;Moda e Vestuário;;0.0;False;RECORRENTE;AMANDA;False;True;Até 31/10 - 10% entrada;ASSINADO
+maio_25;EX20;20.0;SACARIA F BATISTA;11420.0;11420.0;SERRA;Moda e Vestuário;;0.0;False;NOVO;PRISCILA;False;True;10% de entrada e o restante no Cartão de crédito [ 6x ];ASSINADO
+maio_25;P20 ;20.0;EMOBI;10560.0;10560.0;COLATINA;Moda e Vestuário;;0.0;False;NOVO;PRISCILA;False;True;10% de entrada e o restante no Cartão de crédito [ 6x ];ASSINADO
+maio_25;A04-A05 (H11);24.0;TOCA STORE ;10512.0;10512.0;BOM JARDIM;Moda e Vestuário;;0.0;False;NOVO;PRISCILA;False;True;10% de entrada e o restante no Cartão de crédito [ 6x ];ASSINADO
+maio_25;A11-C30 (H17);28.0;NICKS MODA INTIMA;13440.0;13440.0;SERRA;Moda e Vestuário;;0.0;False;RECORRENTE;HINGLYD;False;False;10% COMISSÃO;ASSINADO
+maio_25;G06;30.0;PETTER SATLHER SHOW ROOM;13140.0;13140.0;NÃO INFORMADA;Moda e Vestuário;;0.0;False;;NÃO INFORMADO;False;False;;ASSINADO
+maio_25;EX29 + EX30 (EX29);32.0;REFÚGIO MULTIMARCA;20032.0;20032.0;VITORIA;Moda e Vestuário;;0.0;False;RECORRENTE;AMANDA;False;True;SEBRAE EM 10X NO CARTÃO SEM ENTRADA;ASSINADO
+maio_25;C49-P16 (L02);40.0;JEQUITIBA;20352.0;20352.0;COLATINA;Moda e Vestuário;;0.0;False;RECORRENTE;AMANDA;False;True;10% de entrada e o restante no Cartão de crédito [ 6x ];ASSINADO
+maio_25;G03+ E25 (H31);50.0;ART PÉ CALÇADOS;17940.0;24000.0;VILA VELHA;Moda e Vestuário;;0.0;False;RECORRENTE;AMANDA;False;True;10% de entrada e o restante no Cartão de crédito [ 6x ];ASSINADO
+maio_25;A20-P04-A28-P05 (L01);60.0;COLCHOLANDIA COLCHOES;30528.0;30528.0;VILA VELHA;Moda e Vestuário;;0.0;False;RECORRENTE;AMANDA;False;True;Até 31/10 - 10% entrada;ASSINADO
+maio_25;EX22 + G05;60.0;COAST;25000.0;33180.0;SERRA;Moda e Vestuário;;0.0;False;RECORRENTE;AMANDA;False;True;SEBRAE EM 10X NO CARTÃO SEM ENTRADA;ASSINADO
+maio_25;B02;15.0;LIVRE ARBíTRiO;7200.0;7200.0;ARACRUZ;Moda e Vestuário;;0.0;False;NOVO;PRISCILA;False;True;SEBRAE EM 10X NO CARTÃO SEM ENTRADA;ASSINADO
+maio_25;EX01  ;12.0;BUTIQUE BELLA;7512.0;7512.0;VILA VELHA;Moda e Vestuário;;0.0;False;NOVO;PRISCILA;False;True;10% de entrada e o restante no Cartão de crédito [ 6x ];ASSINADO
+maio_25;E30;20.0;BMOOD;9600.0;9600.0;NÃO INFORMADA;Moda e Vestuário;;0.0;False;NOVO;AMANDA;False;True;10% de entrada e o restante no Cartão de crédito [ 6x ];ASSINADO
+maio_25;EX31;16.0;BY MINI;10016.0;10016.0;NOVA FRIBURGO;Moda e Vestuário;;0.0;False;RECORRENTE;AMANDA;False;True;10% de entrada e o restante no Cartão de crédito [ 6x ];ASSINADO
+maio_25;E26;20.0;IMPRETEX TÊXTIL;9600.0;9600.0;LEOPOLDINA;Moda e Vestuário;;0.0;False;RECORRENTE;AMANDA;False;True;10% de entrada e o restante no Cartão de crédito [ 6x ];ASSINADO
+maio_25;C10;16.0;KAIRÓS MULTIMARCAS;7680.0;7680.0;VITORIA;Moda e Vestuário;;0.0;False;RECORRENTE;AMANDA;False;True;SEBRAE EM 10X NO CARTÃO SEM ENTRADA;ASSINADO
+maio_25;C22;16.0;APPAREL PLUG;7008.0;7008.0;NOVA FRIBURGO;Moda e Vestuário;;0.0;False;RECORRENTE;AMANDA;False;True;Até 31/10 - 10% entrada;ASSINADO
+maio_25;C37;16.0;SEMPRE BELISSIMA;7680.0;7680.0;VITORIA;Moda e Vestuário;;0.0;False;RECORRENTE;AMANDA;False;True;10% de entrada e o restante no Cartão de crédito [ 6x ];ASSINADO
+maio_25;C56;16.0;SABOR NAS MONTANHAS;7680.0;7680.0;VILA VELHA;Moda e Vestuário;;0.0;False;RECORRENTE;AMANDA;False;True;10% de entrada e o restante no Cartão de crédito [ 6x ];ASSINADO
+maio_25;E07;20.0;PRAIA;9600.0;9600.0;VILA VELHA;Moda e Vestuário;;0.0;False;RECORRENTE;AMANDA;False;True;Até 31/10 - 10% entrada;ASSINADO
+maio_25;A07-A08 (H16);24.0;BENDITA CAROLA;11520.0;11520.0;VILA VELHA;Moda e Vestuário;;0.0;False;NOVO;PRISCILA;False;True;10% de entrada e o restante no Cartão de crédito [ 6x ];ASSINADO
+maio_25;F01 ;25.0;BAMBU;12000.0;12000.0;LINHARES;Moda e Vestuário;;0.0;False;RECORRENTE;AMANDA;False;True;SEBRAE EM 10X NO CARTÃO SEM ENTRADA;ASSINADO
+maio_25;A29;12.0;QUICKLY KIDS;5760.0;5760.0;VILA VELHA;Moda e Vestuário;;0.0;False;RECORRENTE;AMANDA;False;True;Até 31/10 - 10% entrada;ASSINADO
+maio_25;C38;16.0;MORENA BELLA MULTIMARCAS;7680.0;7680.0;LINHARES;Moda e Vestuário;;0.0;False;RECORRENTE;AMANDA;False;True;Até 31/10 - 10% entrada;ASSINADO
+maio_25;C52;16.0;MANIA DE CAROL;7680.0;7680.0;VITORIA;Moda e Vestuário;;0.0;False;RECORRENTE;AMANDA;False;True;Até 31/10 - 10% entrada;ASSINADO
+maio_25;E01;20.0;VITORIA CAVALHO MODA FITNESS;8760.0;8760.0;RIO DE JANEIRO;Moda e Vestuário;;0.0;False;NOVO;PRISCILA;False;True;10% de entrada e o restante no Cartão de crédito [ 6x ];ASSINADO
+maio_25;E18;20.0;MARLUCE MODA FEM.;9600.0;9600.0;VITORIA;Moda e Vestuário;;0.0;False;RECORRENTE;AMANDA;False;True;SEBRAE EM 10X NO CARTÃO SEM ENTRADA;ASSINADO
+maio_25;E24 ;20.0;MAVI STORE;5760.0;9600.0;VITORIA;Moda e Vestuário;;0.0;False;RECORRENTE;AMANDA;False;True;SEBRAE EM 10X NO CARTÃO SEM ENTRADA;ASSINADO
+maio_25;A13;12.0;USE NATURAU SHOW ROOM;5760.0;5760.0;SERRA;Moda e Vestuário;;0.0;False;RECORRENTE;AMANDA;False;True;Até 31/10 - 10% entrada;ASSINADO
+maio_25;A22;12.0;TOP MODA;5760.0;5760.0;VITORIA;Moda e Vestuário;;0.0;False;RECORRENTE;AMANDA;False;True;10% de entrada e o restante no Cartão de crédito [ 6x ];ASSINADO
+maio_25;E27;20.0;TIMES CARIOCAS;9600.0;9600.0;GUARAPARI;Moda e Vestuário;;0.0;False;RECORRENTE;AMANDA;False;True;SEBRAE EM 10X NO CARTÃO SEM ENTRADA;ASSINADO
+maio_25;EX37;24.0;LES ELYSEES;15024.0;15024.0;VITORIA;Moda e Vestuário;;0.0;False;RECORRENTE;AMANDA;False;True;Até 31/10 - 10% entrada;ASSINADO
+maio_25;C17-C18 (H13);32.0;LUNE DI ORO;14016.0;14016.0;VITORIA;Moda e Vestuário;;0.0;False;RECORRENTE;AMANDA;False;True;SEBRAE EM 10X NO CARTÃO SEM ENTRADA;ASSINADO
+maio_25;EX19 + C45 (EX19);32.0;DIFERENZZA;16144.0;16144.0;NOVA FRIBURGO;Moda e Vestuário;;0.0;False;RECORRENTE;AMANDA;False;True;10% de entrada e o restante no Cartão de crédito [ 6x ];ASSINADO
+maio_25;B03;15.0;APOLO EYEWEAR;6696.0;6696.0;LINHARES;Moda e Vestuário;;0.0;False;NOVO;PRISCILA;False;True;10% de entrada e o restante no Cartão de crédito [ 6x ] -  sendo passado até o dia 10/03;ASSINADO
+maio_25;E20;20.0;ARTESANATOS DE TEAR DO NORDESTE;8928.0;8928.0;VILA VELHA;Moda e Vestuário;;0.0;False;RECORRENTE;AMANDA;False;True;10% de entrada e o restante no Cartão de crédito [ 6x ];ASSINADO
+maio_25;EX11 + C01 (EX11);32.0;SINAL VERDE;17696.0;17696.0;SAO MATEUS;Moda e Vestuário;;0.0;False;RECORRENTE;AMANDA;False;True;10% de entrada e o restante no Cartão de crédito [ 6x ];ASSINADO
+maio_25;EX38 + EX39 (EX38);40.0;BORANA;21800.0;21800.0;NÃO INFORMADA;Moda e Vestuário;;0.0;False;;NÃO INFORMADO;False;False;;ASSINADO
+maio_25;P12;16.0;DELEITES DOCERIA ;8448.0;8448.0;LINHARES;Casa e Decoração;;0.0;False;RECORRENTE;AMANDA;False;True;10 % DE ENTRADA - PARCELAMENTO NO BOLETO ATÉ O DIA 15/04;ASSINADO
+maio_25;EX25 - A02 (EX25);28.0;VOLKERT JOIAS (Quality Joias);15776.0;15776.0;LINHARES;Casa e Decoração;;0.0;False;RECORRENTE;AMANDA;False;True;10% de entrada e o restante no Cartão de crédito [ 6x ];ASSINADO
+maio_25;C29;16.0;SPORT BISS;7008.0;7008.0;LINHARES;Moda e Vestuário;;0.0;False;RECORRENTE;AMANDA;False;True;10% de entrada e o restante no Cartão de crédito [ 6x ];ASSINADO
+maio_25;C34-C42 (H22);32.0;TROPICAL MODAS;15360.0;15360.0;CARIACICA;Moda e Vestuário;;0.0;False;RECORRENTE;AMANDA;True;False;À vista 5% de desconto - Pix;ASSINADO
+maio_25;P08+P09 (P08);50.0;HELP;24100.0;26400.0;SERRA;Moda e Vestuário;;0.0;False;RECORRENTE;AMANDA;False;True;"Entrada de R$ 2.520,00 até o dia 04/02/2025 o restante em:
+•	Fevereiro R$ 1.500,00 ate o dia 20/02/2025
+•	Marco R$ 1.500,00 até o dia 20/03/2025
+•	Abril R$ 1.500,00 até o dia 08/04/2025";ASSINADO
+maio_25;Q01 ;6.0;AGRESSIVE OCULOS (EYEWEAR);5256.0;5256.0;SERRA;Moda e Vestuário;RECORRENTE;0.0;False;RECORRENTE;AMANDA;False;True;10X PELO SEBRAE;ASSINADO
+maio_25;A14;12.0;MAUREEN;5760.0;5760.0;SERRA;Moda e Vestuário;;0.0;False;RECORRENTE;PRISCILA;False;True;10% DE SINAL E O RESTANTE EM 6X NO CARTÃO dia 01/04;ASSINADO
+maio_25;A19;12.0;A PATOTINHA KIDS;5256.0;5256.0;VITORIA;Moda e Vestuário;;0.0;False;NOVO;PRISCILA;True;False;Pagamento à vista até o dia 14/04;ASSINADO
+maio_25;C06;16.0;CARMEN MAJEWSKI;7008.0;7008.0;SERRA;Moda e Vestuário;;0.0;False;RECORRENTE;AMANDA;False;True;10% de entrada e o restante no Cartão de crédito [ 6x ];ASSINADO
+maio_25;C20;16.0;NOITRE;7680.0;7680.0;SERRA;Moda e Vestuário;;0.0;False;NOVO;AMANDA;False;True;10% de entrada e o restante no Cartão de crédito [ 6x ];ASSINADO
+maio_25;C41;16.0;FOOUND FND;7680.0;7680.0;VILA VELHA;Moda e Vestuário;;0.0;False;RECORRENTE;AMANDA;False;True;Até 31/10 - 10% entrada;ASSINADO
+maio_25;C46;16.0;IN FASHION;7680.0;7176.0;SERRA;Moda e Vestuário;;0.0;False;RECORRENTE;AMANDA;False;True;10% de entrada e o restante no Cartão de crédito [ 6x ];ASSINADO
+maio_25;E05;20.0;ROUPA BONITA;9600.0;9600.0;MANTENARTINS;Moda e Vestuário;;0.0;False;NOVO;PRISCILA;False;True;10X SEM JUROS NO CARTÃO;ASSINADO
+maio_25;E23;20.0;ARQ TATTOO;0.0;9600.0;SERRA;Moda e Vestuário;;0.0;False;RECORRENTE;AMANDA;False;True;10% de entrada e o restante no Cartão de crédito [ 6x ];ASSINADO
+maio_25;EX10 ;30.0;MOUNTAIN;18780.0;18780.0;VILA VELHA;Moda e Vestuário;;0.0;False;RECORRENTE;AMANDA;False;True;Até 31/10 - 10% entrada;ASSINADO
+maio_25;EX14 + EX24 (EX14);32.0;OTICAS DINIZ  ;20032.0;20032.0;VITORIA;Moda e Vestuário;;0.0;False;RECORRENTE;AMANDA;False;True;SEBRAE EM 10X NO CARTÃO SEM ENTRADA;ASSINADO
+maio_25;EX23 + C53 + C54 + C55  (H28);80.0;MEU EXAGERADO;0.0;41320.0;VITORIA;Moda e Vestuário;;0.0;False;RECORRENTE;AMANDA;False;True;10% de entrada e o restante no Cartão de crédito [ 6x ];ASSINADO
+maio_25;EX09;24.0;JAKLAYNE JOIAS;12000.0;15024.0;SERRA;Moda e Vestuário;;0.0;False;RECORRENTE;AMANDA;False;True;10% de entrada e o restante no Cartão de crédito [ 6x ];ASSINADO
+maio_25;A03;12.0;LEBANA ACESSÓRIOS;5256.0;5256.0;VILA VELHA;Moda e Vestuário;;0.0;False;RECORRENTE;AMANDA;False;True;Até 31/10 - 10% entrada;ASSINADO
+maio_25;A21;12.0;TAPETES DO JUAREZ;5760.0;5760.0;VITORIA;Moda e Vestuário;;0.0;False;RECORRENTE;AMANDA;False;False;;ASSINADO
+maio_25;B10;15.0;LOOSE MEN;7200.0;7200.0;VILA VELHA;Moda e Vestuário;;0.0;False;RECORRENTE;AMANDA;True;False;À vista 5% de desconto - Pix;ASSINADO
+maio_25;C03;16.0;ALTERAÇÃO ;7008.0;7008.0;VILA VELHA;Moda e Vestuário;;0.0;False;RECORRENTE;AMANDA;False;True;Até 31/10 - 10% entrada;ASSINADO
+maio_25;C11;16.0;RAÍZES CAPIXABA MULTIMARCAS;7176.0;7176.0;NÃO INFORMADA;Moda e Vestuário;;0.0;False;NOVO;AMANDA;False;False;;ASSINADO
+maio_25;C19;16.0;LANDA;7680.0;7680.0;SERRA;Moda e Vestuário;;0.0;False;RECORRENTE;AMANDA;False;True;10% de entrada e o restante no Cartão de crédito [ 6x ];ASSINADO
+maio_25;C25;16.0;EMPORIO NACIONAL (Antonita/Saia de Chita);7008.0;7008.0;VITORIA;Moda e Vestuário;;0.0;False;RECORRENTE;ELIANE;False;True;10% DE SINAL E O RESTANTE EM 6X NO CARTÃO ;ASSINADO
+maio_25;C26;16.0;ANA GABI SEMIJÓIAS;7680.0;7680.0;VITORIA;Moda e Vestuário;;0.0;False;RECORRENTE;AMANDA;False;True;SEBRAE EM 10X NO CARTÃO SEM ENTRADA;ASSINADO
+maio_25;C36;16.0;AÇUCENA JOIAS (LIRIOS);7680.0;7680.0;SERRA;Moda e Vestuário;;0.0;False;RECORRENTE;AMANDA;False;True;Até 31/10 - 10% entrada;ASSINADO
+maio_25;C40;16.0;REINVENTARE ;7680.0;7680.0;CARIACICA;Moda e Vestuário;;0.0;False;NOVO;PRISCILA;False;True;10% de entrada e o restante no Cartão de crédito [ 6x ];ASSINADO
+maio_25;C51;16.0;ANGÉLICA CRISTINA ACESSÓRIOS;7680.0;7680.0;VILA VELHA;Moda e Vestuário;;0.0;False;RECORRENTE;AMANDA;False;True;10% de entrada e o restante no Cartão de crédito [ 6x ];ASSINADO
+maio_25;P21;20.0;LAÇOS DA ANTONELLA;10560.0;10560.0;NÃO INFORMADA;Moda e Vestuário;;0.0;False;NOVO;PRISCILA;False;False;;ASSINADO
+maio_25;K01;24.0;BALOO BABY KIDS TEENS;11520.0;11520.0;NÃO INFORMADA;Moda e Vestuário;;0.0;False;RECORRENTE;MEU EXG;False;False;;ASSINADO
+maio_25;P19;24.0;FRAGRANCE IMPORT;11568.0;11568.0;ITARANA;Moda e Vestuário;;0.0;False;RECORRENTE;AMANDA;True;False;À vista 5% de desconto - Pix;ASSINADO
+maio_25;F03;25.0;BRISA STORE;12000.0;12000.0;NÃO INFORMADA;Moda e Vestuário;;0.0;False;NOVO;AMANDA;False;True;10% de entrada e o restante no Cartão de crédito [ 6x ];ASSINADO
+maio_25;G04;30.0;BESPOKE BRASIL;14400.0;14400.0;VITORIA;Moda e Vestuário;;0.0;False;RECORRENTE;AMANDA;False;True;10% de entrada e o restante no Cartão de crédito [ 6x ];ASSINADO
+maio_25;G08;30.0;GM USE OFICIAL;14400.0;14400.0;NÃO INFORMADA;Moda e Vestuário;;0.0;False;RECORRENTE;AMANDA;False;True;SEBRAE EM 10X NO CARTÃO SEM ENTRADA;ASSINADO
+maio_25;P07;30.0;MOTOVIX;15840.0;15840.0;CARIACICA;Moda e Vestuário;;0.0;False;RECORRENTE;AMANDA;False;True;10% de entrada e o restante no Cartão de crédito [ 6x ];ASSINADO
+maio_25;B07 + B11 (G07);30.0;FOLIA CHICK;14000.0;14400.0;LINHARES;Moda e Vestuário;;0.0;False;RECORRENTE;AMANDA;False;True;SEBRAE EM 10X NO CARTÃO SEM ENTRADA;ASSINADO
+maio_25;C14+C28(H20);32.0;CANAL STYLE ;15360.0;15360.0;VILA VELHA;Moda e Vestuário;;0.0;False;RECORRENTE;AMANDA;False;True;10% de entrada e o restante no Cartão de crédito [ 6x ];ASSINADO
+maio_25;A15-A23-A24 (H14);36.0;MAVERICKS;15768.0;15768.0;SERRA;Moda e Vestuário;;0.0;False;RECORRENTE;AMANDA;False;True;Até 31/10 - 10% entrada;ASSINADO
+maio_25;P17 + P18;36.0;EMPORIO MAIA;19008.0;19008.0;MARATAIZES;Moda e Vestuário;;0.0;False;NOVO;PRISCILA;False;True;10% de entrada e o restante no Cartão de crédito [ 6x ];ASSINADO
+maio_25;E09 + E10 (H15);40.0;OUTLET VIP + (vip blue);17688.0;17688.0;SANTA MARIA DE JETIBA;Moda e Vestuário;;0.0;False;RECORRENTE;AMANDA;False;True;10% de entrada e o restante no Cartão de crédito [ 6x ];ASSINADO
+maio_25;F05 ;25.0;THE STORE VIX;12000.0;12000.0;CACHOEIRO DE ITAPEMIRIM;Acessórios e Joias;;0.0;False;RECORRENTE;AMANDA;True;False;À vista 5% de desconto - Pix;ASSINADO
+maio_25;B11;15.0;DELICATTA;7200.0;7200.0;NÃO INFORMADA;Acessórios e Joias;;0.0;False;RECORRENTE;AMANDA;False;True;10% de entrada e o restante no Cartão de crédito [ 6x ];ASSINADO
+maio_25;A10;12.0;JÔ PIJAMAS;5760.0;5760.0;VILA VELHA;Outros;;0.0;False;RECORRENTE;AMANDA;False;True;SEBRAE EM 10X NO CARTÃO SEM ENTRADA;ASSINADO
+maio_25;C23 + C24  (H24);32.0;ÁGUA AZUL;15360.0;15360.0;VITORIA;Outros;;0.0;False;RECORRENTE;AMANDA;False;True;10% de entrada e o restante no Cartão de crédito [ 6x ];ASSINADO
+maio_25;C43;16.0;RB STORE;7680.0;7680.0;VITORIA;Outros;;0.0;False;NOVO;PRISCILA;False;True;SEBRAE EM 10X NO CARTÃO SEM ENTRADA;ASSINADO
+maio_25;H02;35.0;QUATTRE;16800.0;16800.0;SERRA;Beleza e Saúde;;0.0;False;NOVO;PRISCILA;False;True;EM 6X NO CARTÃO;ASSINADO
+maio_25;C02;16.0;LOLAQUETTA BOUTIQUE;7680.0;7680.0;SERRA;Beleza e Saúde;;0.0;False;RECORRENTE;AMANDA;False;True;Até 31/10 - 10% entrada;ASSINADO
+maio_25;H09;153.0;CASA VERSO (Los Neto);27500.0;27500.0;VILA VELHA;Beleza e Saúde;;0.0;False;RECORRENTE;AMANDA;False;True;Até 31/10 - 10% entrada;ASSINADO
+maio_25;A12;12.0;VERSÁTIL;5760.0;5760.0;ITAPEMIRIM;Moda e Vestuário;;0.0;False;RECORRENTE;AMANDA;False;True;10% de entrada e o restante no Cartão de crédito [ 6x ];ASSINADO
+maio_25;B12;15.0;VIA SOL CALÇADOS;7200.0;7200.0;GUARAPARI;Moda e Vestuário;;0.0;False;NOVO;PRISCILA;False;True;10% de entrada e o restante no Cartão de crédito [ 6x ];ASSINADO
+maio_25;EX13;12.0;FOR MAN;7512.0;7512.0;SERRA;Moda e Vestuário;;0.0;False;NOVO;PRISCILA;False;True;10% DE SINAL E O RESTANTE EM 6X NO CARTÃO ;ASSINADO
+maio_25;A27 + A18;24.0;ARITANA (procuração);11520.0;11520.0;VILA VELHA;Moda e Vestuário;;0.0;False;NOVO;AMANDA;False;True;10% de entrada e o restante no Cartão de crédito [ 6x ];ASSINADO
+maio_25;D01;18.0;LIFE CLOSET;6048.0;8640.0;VITORIA;Beleza e Saúde;;0.0;False;RECORRENTE;AMANDA;False;False;;ASSINADO
+maio_25;C32-C33 (H21);32.0;OVERFLY E FLYCOMPANY;15360.0;15360.0;VITORIA;Beleza e Saúde;;0.0;False;RECORRENTE;AMANDA;False;True;Até 31/10 - 10% entrada;ASSINADO
+maio_25;Especial;20.0;MANOLITA;0.0;0.0;SERRA;Beleza e Saúde;;0.0;False;NOVO;PRISCILA;False;False;25% DE COMISSÃO EM CIMA DAS VENDAS;ASSINADO
+maio_25;EX07 ;36.0;FIRST CLASS;22536.0;22536.0;VITORIA;Casa e Decoração;;0.0;False;NOVO;PRISCILA;False;True;10% de entrada e o restante no Cartão de crédito [ 6x ];ASSINADO
+maio_25;EX12+C15+C16 (EX12);48.0;FLOREST ;25376.0;25376.0;CARIACICA;Casa e Decoração;;0.0;False;NOVO;AMANDA;False;True;10% DE ENTRADA - RESTANTE EM BOLETO DIA 15/04;ASSINADO
+maio_25;C07-C08 (H19);32.0;LABELLA CALÇADOS;15360.0;15360.0;NÃO INFORMADA;Moda e Vestuário;;0.0;False;;NÃO INFORMADO;False;False;;ASSINADO
+maio_25;EX15 + EX16 (EX15);32.0;AÇUCA MORENO;0.0;18272.0;VITORIA;Moda e Vestuário;;0.0;False;RECORRENTE;AMANDA;False;True;Até 31/10 - 10% entrada;ASSINADO
+maio_25;K05 + A35 + A36 + A37 + C59 + K04 (H32);48.0;CORRENTE BIKE;15000.0;23040.0;NÃO INFORMADA;Esporte e Lazer;;0.0;False;;NÃO INFORMADO;False;False;;ASSINADO
+maio_25;P02 - P03 (P02);48.0;KONYK;25344.0;25344.0;VITORIA;Moda e Vestuário;;0.0;False;RECORRENTE;AMANDA;False;True;SEBRAE EM 10X NO CARTÃO SEM ENTRADA;ASSINADO
+maio_25;C09;16.0;CONIO;7680.0;7680.0;DOMINGOS MARTINS;Moda e Vestuário;;0.0;False;RECORRENTE;AMANDA;False;True;Até 31/10 - 10% entrada;ASSINADO
+maio_25;C21;16.0;MOANE AMORIM;7680.0;7680.0;VILA VELHA;Moda e Vestuário;;0.0;False;RECORRENTE;AMANDA;False;True;10% de entrada e o restante no Cartão de crédito [ 6x ];ASSINADO
+maio_25;C44;16.0;FLORABELLA RIO;7008.0;7008.0;VILA VELHA;Moda e Vestuário;;0.0;False;RECORRENTE;AMANDA;False;True;10% de entrada e o restante no Cartão de crédito [ 6x ];ASSINADO
+maio_25;C47;16.0;STUDIO 115;7680.0;7680.0;VILA VELHA;Moda e Vestuário;;0.0;False;RECORRENTE;AMANDA;True;False;À vista 5% de desconto - Pix;ASSINADO
+maio_25;EX28;16.0;NA BEKA;10016.0;10016.0;VILA VELHA;Moda e Vestuário;;0.0;False;RECORRENTE;AMANDA;False;True;SEBRAE EM 10X NO CARTÃO SEM ENTRADA;ASSINADO
+maio_25;E14;20.0;CASA ERMELINO;9600.0;9600.0;VITORIA;Moda e Vestuário;;0.0;False;RECORRENTE;AMANDA;True;False;À vista 5% de desconto - Pix;ASSINADO
+maio_25;E15;20.0;OFELIA MULTIMARCAS;9600.0;9600.0;VILA VELHA;Moda e Vestuário;;0.0;False;RECORRENTE;AMANDA;False;True;10% de entrada e o restante no Cartão de crédito [ 6x ];ASSINADO
+maio_25;E22;20.0;SÓ JEANS;9600.0;9600.0;VITORIA;Moda e Vestuário;;0.0;False;RECORRENTE;AMANDA;False;True;10% de entrada e o restante no Cartão de crédito [ 6x ];ASSINADO
+maio_25;EX17 + EX18 (EX17);24.0;D MADEIRA (JEQUITIBA);15024.0;15024.0;VILA VELHA;Moda e Vestuário;;0.0;False;RECORRENTE;AMANDA;False;True;10% de entrada e o restante no Cartão de crédito [ 6x ];ASSINADO
+maio_25;F02;25.0;DELITO CASUAL (procuração);10950.0;10950.0;VILA VELHA;Moda e Vestuário;;0.0;False;RECORRENTE;AMANDA;False;True;10% de entrada e o restante no Cartão de crédito [ 6x ];ASSINADO
+maio_25;G01;30.0;BOSKE BRASIL;14400.0;14400.0;VILA VELHA;Moda e Vestuário;;0.0;False;RECORRENTE;AMANDA;False;True;Até 31/10 - 10% entrada;ASSINADO
+maio_25;EX35 - EX36 (EX35);32.0;ASTERIX SUPLEMENTOS;18272.0;18272.0;VILA VELHA;Moda e Vestuário;;0.0;False;RECORRENTE;AMANDA;False;True;10% de entrada e o restante no Cartão de crédito [ 6x ];ASSINADO
+maio_25;EX03-EX04 (EX03);45.0;LEHUA;28170.0;28170.0;NÃO INFORMADA;Moda e Vestuário;;0.0;False;;NÃO INFORMADO;False;False;;ASSINADO
+maio_25;EX08 + EX40 + EX41;60.0;MOVEON ESPORTE;28800.0;37560.0;SERRA;Moda e Vestuário;;0.0;False;RECORRENTE;AMANDA;False;True;10% de entrada e o restante no Cartão de crédito [ 6x ];ASSINADO
+maio_25;H08;153.0;LOS NETO CALÇADOS;27500.0;27500.0;SERRA;Moda e Vestuário;;0.0;False;RECORRENTE;AMANDA;False;True;10% de entrada e o restante no Cartão de crédito [ 6x ];ASSINADO
+maio_25;H07;400.0;LOJAS PIERRE;80000.0;80000.0;NÃO INFORMADA;Moda e Vestuário;;0.0;False;RECORRENTE;AMANDA;False;True;10% de entrada e o restante no Cartão de crédito [ 6x ];ASSINADO
+maio_26;B04;15.0;Onda Verao Fitness;6624.0;8280.0;VILA VELHA;Moda e Vestuário;Fora do target;0.0;False;NOVO;ELIANE;False;True;10% DE ENTRADA E O RESTANTE PARCELADO EM ATÉ 6X SEM JUROS;ASSINADO
+maio_26;C36;16.0;027 Estamparia;6624.0;8832.0;VILA VELHA;Moda e Vestuário;Fora do target;0.0;False;RECORRENTE;ELIANE;False;True;10% DE ENTRADA E O RESTANTE PARCELADO EM ATÉ 6X SEM JUROS 04/06;ASSINADO
+maio_26;H07;400.0;PIERRE;50000.0;50000.0;VILA VELHA;Beleza e Saúde;Target 2;7.0;True;RECORRENTE;ELIANE;False;False;50 MIL DE MINIMO GARANTIDO/ 7% DE COMISSÃO;ASSINADO
+maio_26;Q01 ;6.0;AGRESSIVE OCULOS (EYEWEAR) ;6044.4;6044.4;CARIACICA;Acessórios e Joias;Fora do target;0.0;False;RECORRENTE;ELIANE;False;True;Entrada 10% 31/03 - parcela em 10x no cartão no dia 11/04;ASSINADO
+maio_26;H36;63.0;ARAMIS;;;NÃO INFORMADA;Outros;;0.0;False;RECORRENTE;NÃO INFORMADO;False;False;;ASSINADO
+maio_26;H29;40.0;Agua azul;22080.0;22080.0;VILA VELHA;Moda e Vestuário;Fora do target;0.0;False;RECORRENTE;ELIANE;False;True;10% DE ENTRADA E O RESTANTE PARCELADO EM ATÉ 6X SEM JUROS;ASSINADO
+maio_26;H05;342.0;AKKO SPORT;30000.0;30000.0;SP;Esporte e Lazer;Super target;5.0;True;RECORRENTE;ELIANE;True;False;"PIX COM 5% DE DESCONTO ( Comissão: 5% sobre o faturamento 
+Mínimo garantido: R$ 30.000,00";ASSINADO
+maio_26;C03;16.0;ALTERAÇÃO ;8059.2;8059.2;VITORIA;Moda e Vestuário;Fora do target;0.0;False;RECORRENTE;ELIANE;False;True;10% DE ENTRADA E O RESTANTE PARCELADO EM ATÉ 6X SEM JUROS;ASSINADO
+maio_26;C27;16.0;ANA GABI;8832.0;8832.0;GUARAPARI;Acessórios e Joias;Fora do target;0.0;False;RECORRENTE;ELIANE;False;True;10% DE ENTRADA E O RESTANTE PARCELADO EM ATÉ 6X SEM JUROS;ASSINADO
+maio_26;E08;20.0;ANOMALYA;11040.0;11040.0;VILA VELHA;Moda e Vestuário;Fora do target;0.0;False;RECORRENTE;ELIANE;False;True;10% DE ENTRADA E O RESTANTE PARCELADO EM ATÉ 10X SEM JUROS;ASSINADO
+maio_26;B03;15.0;APOLO EYEWEAR;7700.4;8280.0;SERRA;Acessórios e Joias;Fora do target;0.0;False;RECORRENTE;ELIANE;False;True;10% DE ENTRADA E O RESTANTE PARCELADO EM ATÉ 6X SEM JUROS;ASSINADO
+maio_26;H16 (A07-A08);24.0;APPAREL PLUG;13248.0;13248.0;SERRA;Moda e Vestuário;Fora do target;0.0;False;RECORRENTE; ELIANE ;False;True;10% DE ENTRADA E O RESTANTE PARCELADO EM ATÉ 6X SEM JUROS;ASSINADO
+maio_26;EX15;32.0;APPROVE;19836.8;23036.8;SP;Moda e Vestuário;Super target;0.0;False;RECORRENTE;ELIANE;False;True;10% DE ENTRADA DIFERENÇA EM 6x;ASSINADO
+maio_26;H25 (A+A26+A);36.0;ARITANA;19872.0;19872.0;VILA VELHA;Acessórios e Joias;Fora do target;0.0;False;RECORRENTE;ELIANE;False;True;Entrada de 5 mil e a diferença 25/04;ASSINADO
+maio_26;H02;20.0;ARRIVATA;10488.0;11040.0;VITORIA;Outros;Super target;0.0;False;RECORRENTE;ELIANE;False;True;10% DE ENTRADA E O RESTANTE PARCELADO EM ATÉ 6X SEM JUROS;ASSINADO
+maio_26;H33;63.0;ARAMIS;;0.0;NÃO INFORMADA;Outros;;0.0;False;RECORRENTE;NÃO INFORMADO;False;False;;ASSINADO
+maio_26;H08;112.0;AREZZO;;0.0;NÃO INFORMADA;Outros;;0.0;False;RECORRENTE;NÃO INFORMADO;False;False;;ASSINADO
+maio_26;G03+ E25 (H31);50.0;ART PÉ CALÇADOS;24000.0;27600.0;VITORIA;Moda e Vestuário;Target 1;0.0;False;RECORRENTE;ELIANE;True;False;pagamento a vista;ASSINADO
+maio_26;EX37 EX36;40.0;ASTERIX SUPLEMENTOS;26266.0;28796.0;VILA VELHA;Beleza e Saúde;Target 2;0.0;False;RECORRENTE;ELIANE;False;True;10% de entrada e o restante no Cartão de crédito [ 6x ];ASSINADO
+maio_26;EX09;31.0;AZ Moda Fitness;22316.9;22316.9;VILA VELHA;Esporte e Lazer;Fora do target;0.0;False;RECORRENTE;ELIANE;False;True;10% DE ENTRADA E O RESTANTE PARCELADO EM ATÉ 6X SEM JUROS;ASSINADO
+maio_26;K01;24.0;BALOO BABY KIDS TEENS;11520.0;13248.0;JARDIM CAMBURI;Moda e Vestuário;Target 1;0.0;False;RECORRENTE;ELIANE;False;True;PARCELADO EM 10X SEM ENTRADA;ASSINADO
+maio_26;A27;12.0;Basic outlet ;6624.0;6624.0;CARIACICA;Outros;Fora do target;0.0;False;RECORRENTE;ELIANE;False;True;10% DE ENTRADA E O RESTANTE PARCELADO EM ATÉ 6X SEM JUROS;ASSINADO
+maio_26;C22;20.0;BENDITA CAROLA ESQUINA;11040.0;11040.0;CARIACICA;Moda e Vestuário;Fora do target;0.0;False;RECORRENTE;ELIANE;False;True;10% DE ENTRADA E O RESTANTE PARCELADO EM ATÉ 6X SEM JUROS;ASSINADO
+maio_26;H24 (C23+C24);32.0;BMOOD;17664.0;17664.0;RJ;Moda e Vestuário;Fora do target;0.0;False;RECORRENTE;ELIANE;True;False;PIX COM 5% DE DESCONTO;ASSINADO
+maio_26;EX38 + EX39 (EX38);40.0;BORANA;25070.0;25070.0;VITORIA;Moda e Vestuário;Fora do target;0.0;False;RECORRENTE;ELIANE;False;True;10% DE ENTRADA E O RESTANTE PARCELADO EM ATÉ 6X SEM JUROS;ASSINADO
+maio_26;G01;30.0;BOSKE BRASIL;16560.0;16560.0;VILA VELHA;Moda e Vestuário;Fora do target;0.0;False;RECORRENTE;ELIANE;False;True;10% DE ENTRADA E O RESTANTE PARCELADO EM ATÉ 6X SEM JUROS;ASSINADO
+maio_26;C38;16.0;TT LOVE LINGERIE;3000.0;8832.0;VITORIA;Moda e Vestuário;Fora do target;0.0;False;RECORRENTE;ELIANE;False;True;10% DE ENTRADA E O RESTANTE PARCELADO EM ATÉ 6X SEM JUROS;ASSINADO
+maio_26;EX01  ;12.0;BUTIQUE BELLA ;8206.86;8638.8;VITORIA;Outros;Fora do target;0.0;False;RECORRENTE;ELIANE;False;True;10% DE ENTRADA E O RESTANTE PARCELADO EM ATÉ 6X SEM JUROS;ASSINADO
+maio_26;EX28;24.0;Butterfly;13248.0;13248.0;VILA VELHA;Moda e Vestuário;Fora do target;0.0;False;RECORRENTE;ELIANE;False;True;10% DE ENTRADA E O RESTANTE PARCELADO EM ATÉ 6X SEM JUROS;ASSINADO
+maio_26;C02;16.0;CARMEN MAJEWSKI ;8832.0;8832.0;VILA VELHA;Moda e Vestuário;Fora do target;0.0;False;RECORRENTE;ELIANE;True;False;PIX COM 5% DE DESCONTO;ASSINADO
+maio_26;E16;20.0;CIRANDA BABY - ;11040.0;11040.0;VITORIA;Outros;Fora do target;0.0;False;RECORRENTE;ELIANE;False;True;10% DE ENTRADA E O RESTANTE PARCELADO EM ATÉ 6X SEM JUROS;ASSINADO
+maio_26;E23;20.0;CODIGO X (ALTA SERRA);11040.0;11040.0;COLATINA;Moda e Vestuário;Fora do target;0.0;False;RECORRENTE;ELIANE;False;True;10% DE ENTRADA E O RESTANTE PARCELADO EM ATÉ 6X SEM JUROS;ASSINADO
+maio_26;H46;68.0;COLCCI K.E ( TRE ECOMMERCE LTDA);32640.0;37536.0;CURITIBA;Outros;Super target;0.0;False;RECORRENTE;ELIANE;False;False;;ASSINADO
+maio_26;L01 (A20-P04-A28-P05);60.0;COLCHOLANDIA COLCHOES;33351.84;35107.2;SERRA;Casa e Decoração;Fora do target;0.0;False;RECORRENTE;ELIANE;False;True;10% DE ENTRADA E O RESTANTE PARCELADO EM ATÉ 6X SEM JUROS;ASSINADO
+maio_26;H45;60.0;ALTA ESTAÇÃO;27400.0;33120.0;NÃO INFORMADA;Moda e Vestuário;Fora do target;0.0;False;RECORRENTE;ELIANE;False;False;;ASSINADO
+maio_26;EX50 (C09 + C10);32.0;CONIO;17664.0;17664.0;VITORIA;Moda e Vestuário;Fora do target;0.0;False;RECORRENTE;ELIANE;False;True;10% DE SINAL E O RESTANTE EM 6X NO CARTÃO ;ASSINADO
+maio_26;C21;12.0;Mania de Carol;6624.0;6624.0;RJ;Moda e Vestuário;Fora do target;0.0;False;RECORRENTE;ELIANE;False;True;10% DE ENTRADA E O RESTANTE PARCELADO EM ATÉ 6X SEM JUROS;ASSINADO
+maio_26;A32;12.0;CORAÇÃO DÁ INDIA;6624.0;6624.0;VITORIA;Moda e Vestuário;Fora do target;0.0;False;RECORRENTE;ELIANE;False;True;10% DE ENTRADA E O RESTANTE PARCELADO EM ATÉ 6X SEM JUROS;ASSINADO
+maio_26;EX17 + EX18 (EX17);24.0;D MADEIRA (JEQUITIBA);17277.6;17277.6;LINHARES;Casa e Decoração;Fora do target;0.0;False;RECORRENTE;ELIANE;False;True;10% de entrada e o restante no Cartão de crédito [ 6x ];ASSINADO
+maio_26;P12;16.0;DELEITES DOCERIA ;9715.2;9715.2;SP;Outros;Fora do target;0.0;False;RECORRENTE;ELIANE;False;False;;ASSINADO
+maio_26;F02;25.0;DELITO CASUAL ;12592.5;12592.5;VITORIA;Acessórios e Joias;Fora do target;0.0;False;RECORRENTE;ELIANE;False;True;10% DE ENTRADA E O RESTANTE PARCELADO EM ATÉ 6X SEM JUROS;ASSINADO
+maio_26;EX19 + C45 (EX19);32.0;DIFERENZZA;18565.6;18565.6;VITORIA;Moda e Vestuário;Target 1;0.0;False;RECORRENTE;ELIANE;False;True;10% DE ENTRADA E O RESTANTE PARCELADO EM ATÉ 6X SEM JUROS;ASSINADO
+maio_26;H28 + A31 (H28);40.0;DONA BELLA;22080.0;22080.0;CARIACICA;Outros;Fora do target;0.0;False;NOVO;BRUNA;False;True;Entrada 31/05 e 6 Parcelas à partir do dia 05/04;ASSINADO
+maio_26;C48;16.0;DONNA BIJU;8832.0;8832.0;SERRA;Acessórios e Joias;Fora do target;0.0;False;RECORRENTE;ELIANE;False;True;10% DE ENTRADA E O RESTANTE PARCELADO EM ATÉ 6X SEM JUROS;ASSINADO
+maio_26;H48 (A19 P17);48.0;EMPORIO MAIA;27059.04;29145.6;SERRA;Moda e Vestuário;Fora do target;0.0;False;RECORRENTE;ELIANE;False;True;10% DE ENTRADA E O RESTANTE PARCELADO EM ATÉ 6X SEM JUROS;ASSINADO
+maio_26;E02 ;20.0;DRICA MORENA;11040.0;11040.0;VILA VELHA;Moda e Vestuário;Fora do target;0.0;False;RECORRENTE;ELIANE;False;True; Cartão de crédito 30/04 [ 6x ];ASSINADO
+maio_26;C25 ;16.0;EMPORIO NACIONAL (Antonita/Saia de Chita);8832.0;8832.0;LINHARES;Moda e Vestuário;Fora do target;0.0;False;RECORRENTE;ELIANE;False;True;10% DE ENTRADA E O RESTANTE PARCELADO EM ATÉ 6X SEM JUROS;ASSINADO
+maio_26;H04;45.0;EVIDENCE;24840.0;24840.0;NÃO INFORMADA;Outros;Target 1;0.0;False;RECORRENTE;ELIANE;False;False;;ASSINADO
+maio_26;H42;18.0;EVIDENCE;9936.0;9936.0;SANTA MARIA DE JETIBA;Moda e Vestuário;Target 1;0.0;False;RECORRENTE;ELIANE;False;False;;ASSINADO
+maio_26;EX07 ;;FIRST CLASS;30000.0;61277.89;VITORIA;Casa e Decoração;Fora do target;8.0;True;RECORRENTE;ELIANE;False;False;30 mil de minimo garantido e 8% de Comissão;ASSINADO
+maio_26;C44;16.0;FLORABELLA RIO;8059.2;8832.0;NOVA FRIBURGO;Moda e Vestuário;Fora do target;0.0;False;RECORRENTE;ELIANE;False;True;10% DE ENTRADA E O RESTANTE PARCELADO EM ATÉ 10X SEM JUROS;ASSINADO
+maio_26;A09;12.0;FLORENTE JOIAS;6624.0;6624.0;CACHOEIRO;Acessórios e Joias;Fora do target;0.0;False;RECORRENTE;ELIANE;False;True;10% DE ENTRADA E O RESTANTE PARCELADO EM ATÉ 6X SEM JUROS;ASSINADO
+maio_26;EX12+C15+C16 (EX12);48.0;FLOREST ;29182.4;29182.4;VILA VELHA;Moda e Vestuário;Fora do target;0.0;False;RECORRENTE;ELIANE;False;True;SEM ENTRADA PARCELADO EM ATÉ 6X SEM JUROS;ASSINADO
+maio_26;EX13;12.0;FOR MEN;8638.8;8638.8;ANCHIETA;Moda e Vestuário;Fora do target;0.0;False;RECORRENTE;ELIANE;False;True;10% DE ENTRADA E O RESTANTE PARCELADO EM ATÉ 6X SEM JUROS;ASSINADO
+maio_26;C41;16.0;Carretilhas Vix;2000.0;8832.0;SERRA;Outros;Fora do target;0.0;False;;ELIANE;False;False;;ASSINADO
+maio_26;P19;24.0;FRAGRANCE IMPORT;13303.2;13303.2;SERRA;Outros;Fora do target;0.0;False;RECORRENTE;ELIANE;False;True;10% DE ENTRADA E O RESTANTE PARCELADO EM ATÉ 6X SEM JUROS;ASSINADO
+maio_26;EX32;16.0;LADORA;11518.4;11518.4;VILA VELHA;Moda e Vestuário;Fora do target;0.0;False;RECORRENTE;ELIANE;False;True;10% de entrada e o restante no Cartão de crédito [ 6x ];ASSINADO
+maio_26;D02;18.0;HAUS ;9936.0;9936.0;SP;Casa e Decoração;Fora do target;0.0;False;RECORRENTE;ELIANE;False;True;10% de entrada e o restante no Cartão de crédito [ 6x ];ASSINADO
+maio_26;P08+P09 (P08);50.0;HELP ;27324.0;30360.0;VITORIA;Moda e Vestuário;Fora do Target;0.0;False;RECORRENTE;ELIANE;False;True;PAGAMENTO 20/03 10% DE ENTRADA DIFERENÇA EM 6x;ASSINADO
+maio_26;C17;16.0;IN FASHION;8832.0;8832.0;VILA VELHA;Moda e Vestuário;Fora do target;0.0;False;RECORRENTE;ELIANE;False;False;;ASSINADO
+maio_26;EX06 ;;ORIGENS;18000.0;24116.65;VITORIA;Moda e Vestuário;Target 1;0.0;False;RECORRENTE;ELIANE;False;True;10% DE ENTRADA PASSAR CARTAO ATÉ DIA 30/04;ASSINADO
+maio_26;EX05 ;45.0;ISADORA DUNCAN (TUCHA LINGERIE );21833.62;22982.75;VITORIA;Moda e Vestuário;Fora do target;0.0;False;RECORRENTE;ELIANE;False;True;Sem  entrada e o restante no Cartão de crédito [ 6x ];ASSINADO
+maio_26;E06;15.0;IZAURA ;8280.0;8280.0;VITORIA;Moda e Vestuário;Fora do target;0.0;False;RECORRENTE;ELIANE;False;True;10% DE ENTRADA E O RESTANTE PARCELADO EM ATÉ 6X SEM JUROS;ASSINADO
+maio_26;P07;30.0;Jheny Bolsas;16560.0;18216.0;SERRA;Acessórios e Joias;TARGET 2;0.0;False;RECORRENTE;ELIANE;False;True;10% DE ENTRADA E O RESTANTE PARCELADO EM ATÉ 6X SEM JUROS;ASSINADO
+maio_26;L02 (C49-P16);40.0;JEQUITIBA;23404.8;23404.8;LINHARES;Casa e Decoração;Fora do target;0.0;False;RECORRENTE;ELIANE;False;False;;ASSINADO
+maio_26;A10;12.0;JÔ PIJAMAS;6624.0;6624.0;ITAPEMIRIM;Moda e Vestuário;Fora do target;0.0;False;RECORRENTE;ELIANE;False;True;10% DE ENTRADA E O RESTANTE PARCELADO EM ATÉ 6X SEM JUROS;ASSINADO
+maio_26;E11;35.0;KIDS UP;17388.0;19320.0;VITORIA;Outros;Fora do target;0.0;False;RECORRENTE;ELIANE;False;True;10% DE ENTRADA E O RESTANTE PARCELADO EM ATÉ 10X SEM JUROS;ASSINADO
+maio_26;P02 - P03 (P02);48.0;KONYK;29145.6;29145.6;SERRA;Moda e Vestuário;Fora do target;0.0;False;RECORRENTE;ELIANE;True;False;À vista 5% de desconto - Pix;ASSINADO
+maio_26;H19 (C07-C08);32.0;LABELLA CALÇADOS;15360.0;17664.0;VITORIA;Calçados;Target 1;0.0;False;RECORRENTE;ELIANE;True;False;PIX COM 5% DE DESCONTO;ASSINADO
+maio_26;E04;20.0;LADORA;11040.0;11040.0;VILA VELHA;Moda e Vestuário;Fora do target;0.0;False;RECORRENTE;ELIANE;False;False;;ASSINADO
+maio_26;E03;20.0;Alpha Moda Masculina;11040.0;11040.0;VILA VELHA;Moda e Vestuário;Fora do target;0.0;False;RECORRENTE;ELIANE;False;False;;ASSINADO
+maio_26;C20;16.0;LARISSA MAZZONI;7296.0;8832.0;VILA VELHA;Moda e Vestuário;Fora do target;0.0;False;RECORRENTE;ELIANE;False;True;10% DE ENTRADA E O RESTANTE PARCELADO EM ATÉ 6X SEM JUROS;ASSINADO
+maio_26;A03;12.0;LEBANA ACESSÓRIOS;6044.4;6044.4;VITORIA;Acessórios e Joias;Fora do target;0.0;False;RECORRENTE;ELIANE;False;True;10% DE ENTRADA E O RESTANTE PARCELADO EM ATÉ 6X SEM JUROS;ASSINADO
+maio_26;EX03-EX04 (EX03);45.0;LEHUA;29071.39;32395.5;VITORIA;Moda e Vestuário;Fora do target;0.0;False;RECORRENTE;ELIANE;False;True;SEM ENTRADA  - PARCELADO EM ATÉ 6X SEM JUROS;ASSINADO
+maio_26;EX26 ;12.0;LEVE & LINDA;6624.0;6624.0;VILA  VELHA;Moda e Vestuário;Fora do target;0.0;False;NOVO;ELIANE;False;True;10% DE ENTRADA E O RESTANTE PARCELADO EM ATÉ 6X SEM JUROS;ASSINADO
+maio_26;EX35 ;16.0;LIMÃO DOCE;10510.4;10510.4;VILA VELHA;Moda e Vestuário;Fora do target;0.0;False;RECORRENTE;ELIANE;False;True;10% de entrada e o restante no Cartão de crédito [ 6x ];ASSINADO
+maio_26;F03;25.0;LISS LARA;13110.0;13800.0;SERRA;Moda e Vestuário;Fora do target;0.0;False;RECORRENTE;ELIANE;False;True;10% DE ENTRADA E O RESTANTE PARCELADO EM ATÉ 6X SEM JUROS;ASSINADO
+maio_26;B02;15.0;LIVRE ARBíTRiO;8280.0;8280.0;VILA VELHA;Moda e Vestuário;Fora do target;0.0;False;RECORRENTE;ELIANE;False;True;10% de entrada e o restante no Cartão de crédito [ 6x ];ASSINADO
+maio_26;H20 ( C13 C14+C28);48.0;LOJA CANAL ;;26496.0;VITORIA;Moda e Vestuário;Fora do target;0.0;False;RECORRENTE;ELIANE;False;True;10% DE ENTRADA E O RESTANTE PARCELADO EM ATÉ 6X SEM JUROS;ASSINADO
+maio_26;Especial ( P20,H32,H35,E30,E27,G04....;418.0; MEU SOFÁ ;;;VILA VELHA;Casa e Decoração;Fora do target;6.0;True;NOVO;ELIANE;False;False;6% DE COMISSÃO SEM MINIMO GARANTIDO;ASSINADO
+maio_26;F01 ;25.0;Luiza Mendes grife;13800.0;13800.0;VILA VELHA;Moda e Vestuário;Target 1;0.0;False;NOVO;ELIANE;False;True;R$5 mil de entrada até o dia 27/03/26, R$5mil até dia 20/04/26 e restante no cartão;ASSINADO
+maio_26;H13 (C19-C18);32.0;LUNE DI ORO;16118.4;16118.4;MUNIZ FREIRE;Acessórios e Joias;Fora do target;0.0;False;RECORRENTE;ELIANE;False;True;10% de entrada e o restante no Cartão de crédito [ 6x ];ASSINADO
+maio_26;EX02  ;;MAGIA DO MAR ;15000.0;18860.0;VILA VELHA;Moda e Vestuário;Fora do target;0.0;False;RECORRENTE;ELIANE;True;False;PAGAMENTO A VISTA COM 5% DE DESCONTO;ASSINADO
+maio_26;A34;12.0;MAIS SABOR DOCES CASEIROS;6624.0;6624.0;VILA VELHA;Outros;Fora do target;0.0;False;RECORRENTE;ELIANE;False;True;10% DE ENTRADA E O RESTANTE PARCELADO EM ATÉ 6X SEM JUROS;ASSINADO
+maio_26;H01;79.0;MARCI & ALMA;41427.6;43608.0;COLATINA;Outros;Fora do target;0.0;False;RECORRENTE;ELIANE;False;True;6x Sem entrada;ASSINADO
+maio_26;E18;20.0;MARLUCE MODA FEM.;11040.0;11040.0;SANTA LEOPOLDINA;Moda e Vestuário;Fora do target;0.0;False;RECORRENTE;ELIANE;False;True;10% DE ENTRADA E O RESTANTE PARCELADO EM ATÉ 6X SEM JUROS;ASSINADO
+maio_26;C06;16.0;MESTRE DOS SUPLEMENTOS;8832.0;8832.0;VITORIA;Beleza e Saúde;Target 2;0.0;False;RECORRENTE;ELIANE;False;True;10% DE ENTRADA E O RESTANTE PARCELADO EM ATÉ 6X SEM JUROS;ASSINADO
+maio_26;A01;12.0;MODATIVA MULTIMARCAS;6044.4;6044.4;SERRA;Moda e Vestuário;target 1;0.0;False;RECORRENTE;ELIANE;False;True;10% DE ENTRADA E O RESTANTE PARCELADO EM ATÉ 6X SEM JUROS;ASSINADO
+maio_26;EX10 ;30.0;MOUNTAIN;21597.0;21597.0;VILA VELHA;Moda e Vestuário;Fora do target;0.0;False;RECORRENTE;ELIANE;False;True;10% DE ENTRADA E O RESTANTE PARCELADO EM ATÉ 6X SEM JUROS;ASSINADO
+maio_26;C39;16.0;NANA KIDS;8059.2;8059.2;VITORIA;Moda e Vestuário;Fora do target;0.0;False;RECORRENTE;ELIANE;False;True;10% de entrada e o restante no Cartão de crédito [ 6x ];ASSINADO
+maio_26;K02;24.0;NEW GRIFF STORES;12088.8;13248.0;VILA VELHA;Moda e Vestuário;Fora do target;0.0;False;RECORRENTE;ELIANE;False;True;10% DE ENTRADA E O RESTANTE PARCELADO EM ATÉ 6X SEM JUROS;ASSINADO
+maio_26;H17 (A11-C30);28.0;NICKS MODA INTIMA;15456.0;15456.0;SERRA;Outros;Fora do target;0.0;False;RECORRENTE;ELIANE;False;True;10% DE ENTRADA E O RESTANTE PARCELADO EM ATÉ 6X SEM JUROS;ASSINADO
+maio_26;E15;20.0;OFELIA MULTIMARCAS;11040.0;11040.0;SERRA;Moda e Vestuário;target 1;0.0;False;RECORRENTE;ELIANE;False;True;10% de entrada e o restante no Cartão de crédito [ 6x ];ASSINADO
+maio_26;EX14 + EX24 (EX14);32.0;OTICAS DINIZ  ;23036.8;23036.8;VITORIA;Acessórios e Joias;Fora do target;0.0;False;RECORRENTE;ELIANE;True;False;PIX COM 5% DE DESCONTO;ASSINADO
+maio_26;E09;25.0;OUTLET VIP + (vip blue);12700.0;12713.25;VITORIA;Moda e Vestuário;Fora do target;0.0;False;RECORRENTE;ELIANE;False;True;10% DE ENTRADA E O RESTANTE PARCELADO EM ATÉ 6X SEM JUROS;ASSINADO
+maio_26;H21 (C32-C33);32.0;OVERFLY E FLYCOMPANY;17664.0;17664.0;VITORIA;Moda e Vestuário;Fora do target;0.0;False;RECORRENTE;ELIANE;False;True;10% DE ENTRADA E O RESTANTE PARCELADO EM ATÉ 6X SEM JUROS;ASSINADO
+maio_26;C40;16.0;PALOMA DUTRA;8390.4;8832.0;CARIACICA;Outros;Fora do target;0.0;False;NOVO;BRUNA;False;True;10% DE ENTRADA E O RESTANTE PARCELADO EM ATÉ 6X SEM JUROS;ASSINADO
+maio_26;EX42;20.0;PANELAS CASA LAR;11040.0;11040.0;MG;Outros;Fora do target;0.0;False;RECORRENTE;ELIANE;False;True;10% de entrada e o restante no Cartão de crédito [ 6x ];ASSINADO
+maio_26;A12+A13;24.0;PANELAS ULTRA PREMIUM OUTLET;13248.0;13248.0;SP;Outros;Fora do target;0.0;False;RECORRENTE;ELIANE;False;True;10% DE ENTRADA E O RESTANTE PARCELADO EM ATÉ 6X SEM JUROS;ASSINADO
+maio_26;G06;30.0;PETTER SATLHER SHOW ROOM;15111.0;15111.0;LARANJEIRAS;Moda e Vestuário;Target 1;0.0;False;RECORRENTE;ELIANE;False;True;10% DE ENTRADA E O RESTANTE PARCELADO EM ATÉ 6X SEM JUROS;ASSINADO
+maio_26;C47;16.0;PHONE PRIME;8832.0;8832.0;SERRA;Acessórios e Joias;Fora do target;0.0;False;RECORRENTE;ELIANE;False;True;Até 31/10 - 10% entrada;ASSINADO
+maio_26;C43;16.0;Pijamas momentos ;8832.0;8832.0;GUARAPARI;Moda e Vestuário;Fora do target;0.0;False;RECORRENTE;ELIANE;False;True;10% DE ENTRADA E O RESTANTE PARCELADO EM ATÉ 6X SEM JUROS;ASSINADO
+maio_26;C12;16.0;PIMENTA CHEIRO FITNESS;8059.2;8059.2;NOVA FRIBURGO;Moda e Vestuário;Fora do target;0.0;False;RECORRENTE;ELIANE;False;True;10% DE ENTRADA E O RESTANTE PARCELADO EM ATÉ 6X SEM JUROS;ASSINADO
+maio_26;E07;20.0;PRAIA;11040.0;11040.0;VITORIA;Outros;Fora do target;0.0;False;RECORRENTE;ELIANE;True;False;PIX COM 5% DE DESCONTO;ASSINADO
+maio_26;C31;16.0;PRISON;8832.0;8832.0;VILA VELHA;Moda e Vestuário;Fora do target;0.0;False;RECORRENTE;ELIANE;True;False;PIX COM 5% DE DESCONTO;ASSINADO
+maio_26;H26 (F04F07P13P14);100.0;PRIVILEGE COLCHÕES;50255.0;55200.0;SERRA;Moda e Vestuário;Fora do target;0.0;False;RECORRENTE;ELIANE;False;True;10% de entrada e o restante no Cartão de crédito [ 10x ];ASSINADO
+maio_26;EX22;30.0;QUATRE;16560.0;16560.0;VITORIA;Acessórios e Joias;Fora do target;0.0;False;RECORRENTE;ELIANE;False;True;10% DE ENTRADA E O RESTANTE PARCELADO EM ATÉ 6X SEM JUROS;ASSINADO
+maio_26;EX21;30.0;RAIZES;19699.5;19699.5;VILA VELHA;Moda e Vestuário;Fora do target;0.0;False;RECORRENTE;ELIANE;False;True;10% DE ENTRADA E O RESTANTE PARCELADO EM ATÉ 6X SEM JUROS;ASSINADO
+maio_26;C11;16.0;RAIZES CAPIXABA MULTIMARCAS;8252.4;8252.4;VILA VELHA;Moda e Vestuário;Fora do target;0.0;False;RECORRENTE;ELIANE;False;True;10% DE ENTRADA E O RESTANTE PARCELADO EM ATÉ 6X SEM JUROS;ASSINADO
+maio_26;E13;20.0;Ranfer;11040.0;11040.0;VITORIA;Moda e Vestuário;Fora do target;0.0;False;RECORRENTE;ELIANE;False;False;;ASSINADO
+maio_26;C35;16.0; RB STORE ;8390.4;8832.0;SANTA MARIA DE JETIBA;Moda e Vestuário;Fora do target;0.0;False;RECORRENTE;ELIANE;False;True;10% de entrada e o restante no Cartão de crédito [ 6x ];ASSINADO
+maio_26;A16;12.0;RENDA-SE LINGERIE;6624.0;6624.0;VITORIA;Moda e Vestuário;Fora do target;0.0;False;RECORRENTE;ELIANE;False;True;10% DE ENTRADA E O RESTANTE PARCELADO EM ATÉ 6X SEM JUROS;ASSINADO
+maio_26;E05;20.0;ROUPA BONITA;11040.0;11040.0;VITORIA;Moda e Vestuário;Fora do target;0.0;False;RECORRENTE;ELIANE;False;True;10% DE ENTRADA - RESTANTE EM BOLETO DIA 15/04;ASSINADO
+maio_26;C56;16.0;SABOR NAS MONTANHAS;8832.0;8832.0;VITORIA;Outros;Fora do target;0.0;False;RECORRENTE;ELIANE;False;False;;ASSINADO
+maio_26;EX20;20.0;SACARIA F BATISTA;13133.0;13133.0;CARIACICA;Casa e Decoração;Fora do target;0.0;False;RECORRENTE;ELIANE;False;True;10% DE ENTRADA E O RESTANTE PARCELADO EM ATÉ 6X SEM JUROS;ASSINADO
+maio_26;C37;16.0;SEMPRE BELISSIMA;8832.0;8832.0;RJ;Acessórios e Joias;Fora do target;0.0;False;RECORRENTE;ELIANE;False;True;10% DE ENTRADA E O RESTANTE PARCELADO EM ATÉ 6X SEM JUROS;ASSINADO
+maio_26;K03;24.0;SNAP BOARD ;13248.0;13248.0;VITORIA;Calçados;Fora do target;0.0;False;RECORRENTE;ELIANE;False;False;;ASSINADO
+maio_26;P01;16.0;Sport Biss;8868.8;8868.8;SERRA;Moda e Vestuário;Fora do target;0.0;False;RECORRENTE;ELIANE;False;True;10% DE ENTRADA E O RESTANTE PARCELADO EM ATÉ 6X SEM JUROS;ASSINADO
+maio_26;E12;20.0;SUAVE ELEGÂNCIA;10074.0;10074.0;SERRA;Moda e Vestuário;Fora do target;0.0;False;RECORRENTE;ELIANE;False;True;10% DE ENTRADA E O RESTANTE PARCELADO EM ATÉ 6X SEM JUROS;ASSINADO
+maio_26;A21;12.0;TAPETES DO JUAREZ;6624.0;6624.0;SERRA;Casa e Decoração;Fora do target;0.0;False;RECORRENTE;ELIANE;False;True;10% de entrada e o restante no Cartão de crédito [ 6x ];ASSINADO
+maio_26;H14;12.0;TILT;6624.0;6624.0;VITORIA;Moda e Vestuário;Fora do target;0.0;False;RECORRENTE;ELIANE;False;True;10% DE ENTRADA E O RESTANTE PARCELADO EM ATÉ 6X SEM JUROS;ASSINADO
+maio_26;H11 (A04-A05);24.0;TOCA STORE ;12088.8;12088.8;VILA VELHA;Moda e Vestuário;Fora do target;0.0;False;RECORRENTE;ELIANE;False;True;10% de entrada e o restante no Cartão de crédito [ 6x ];ASSINADO
+maio_26;H22 (C34-C42);32.0;Tropical modas multimarcas ;17664.0;17664.0;JACARAIPE;Outros;Fora do target;0.0;False;RECORRENTE;ELIANE;False;True;10% DE ENTRADA E O RESTANTE PARCELADO EM ATÉ 6X SEM JUROS;ASSINADO
+maio_26;EX33;16.0;TT LOVE LINGERIE;11518.4;11518.4;VITORIA;Moda e Vestuário;Fora do target;0.0;False;RECORRENTE;ELIANE;False;True;10% DE ENTRADA E O RESTANTE PARCELADO EM ATÉ 6X SEM JUROS;ASSINADO
+maio_26;C05;16.0;UNIVERSO MASCULINO;8832.0;8832.0;VILA VELHA;Moda e Vestuário;Target 1;0.0;False;RECORRENTE;ELIANE;False;True;10% DE ENTRADA E O RESTANTE PARCELADO EM ATÉ 6X SEM JUROS;ASSINADO
+maio_26;A06;12.0;USE MIRRA;6624.0;6624.0;RJ;Moda e Vestuário;Fora do target;0.0;False;NOVO;ELIANE;False;True;10% DE ENTRADA E O RESTANTE PARCELADO EM ATÉ 6X SEM JUROS;ASSINADO
+maio_26;EX31;16.0;USE TY;11518.4;11518.4;NÃO INFORMADA;Moda e Vestuário;Fora do target;0.0;False;RECORRENTE;ELIANE;False;True;10% DE ENTRADA E O RESTANTE PARCELADO EM ATÉ 6X SEM JUROS;ASSINADO
+maio_26;EX29 + EX30 (EX29);28.0;LAÇOS DE ANTONELA;13440.0;20157.2;LINHARES;Outros;Fora do target;0.0;False;RECORRENTE;ELIANE;True;False;PIX COM 5% DE DESCONTO;ASSINADO
+maio_26;C50;24.0;ROSI MODAS;11000.0;13248.0;SERRA;Moda e Vestuário;Fora do target;0.0;False;RECORRENTE;ELIANE;False;True;10% DE ENTRADA DIFERENÇA EM 6X 25/04;ASSINADO
+maio_26;E26;20.0;Patricia Lenzi;8280.0;11040.0;CARIACICA;Moda e Vestuário;Target 1;0.0;False;RECORRENTE;ELIANE;False;True;10X NO CARTÃO SEM ENTRADA;ASSINADO
+maio_26;E19;20.0;LOHAN PERFUMES;8280.0;11040.0;NÃO INFORMADA;Outros;Fora do target;0.0;False;RECORRENTE;ELIANE;False;False;;ASSINADO
+maio_26;E14;20.0;Room Decor ;11040.0;11040.0;VITORIA;Casa e Decoração;Fora do target;0.0;False;RECORRENTE;ELIANE;False;True;10% DE ENTRADA E O RESTANTE PARCELADO EM ATÉ 6X SEM JUROS;ASSINADO
+maio_26;E22;20.0;Anny calçados e acessórios ;11040.0;11040.0;SERRA;Calçados;Fora do target;0.0;False;RECORRENTE/NOVO;ELIANE;False;True;10% DE ENTRADA E O RESTANTE PARCELADO EM ATÉ 6X SEM JUROS;ASSINADO
+maio_26;A33;;PONTAL STORE;12420.0;12420.0;GUARAPARI;Moda e Vestuário;Fora do target;0.0;False;RECORRENTE;ELIANE;False;False;;ASSINADO
+maio_26;C46;16.0;DYENI CLOSET ;8832.0;8832.0;CARIACICA;Moda e Vestuário;Fora do target;0.0;False;NOVO;BRUNA;False;True;10% de entrada e o restante no Cartão de crédito [ 6x ];ASSINADO
+maio_26;C26;16.0;Fusion tattoo e piercing ;8832.0;8832.0;CARIACICA;Beleza e Saúde;Fora do target;0.0;False;NOVO;BRUNA;True;False;Á VISTA NO PIX COM 5% DE DESCONTO 10/04;ASSINADO
+maio_26;G08;40.0;Angélica Cristina Acessórios ;5000.0;22080.0;MG;Acessórios e Joias;Fora do target;0.0;False;RECORRENTE;ELIANE;True;False;PAGAMENTO  A VISTA NA SEGUNDA FEIRA DIA 04/05;ASSINADO
+maio_26;P06;32.0;GM Modas;13800.0;23036.8;CACHOEIRO;Moda e Vestuário;Fora do target;0.0;False;RECORRENTE;ELIANE;False;True;10% DE ENTRADA E O RESTANTE PARCELADO EM ATÉ 6X SEM JUROS;ASSINADO
+maio_26;EX27;16.0;AÇUCENA JOIAS (LIRIOS);9918.4;9918.4;RJ;Acessórios e Joias;Fora do target;0.0;False;RECORRENTE;ELIANE;False;True;10% DE ENTRADA E O RESTANTE PARCELADO EM ATÉ 6X SEM JUROS;ASSINADO
+maio_26;G07 ;30.0;AÇUCAR MORENO;16560.0;16560.0;VITORIA;Outros;Fora do target;0.0;False;RECORRENTE;ELIANE;False;False;;ASSINADO
+maio_26;D01;18.0;MAHALO;9439.2;9936.0;VILA VELHA;Outros;Fora do target;0.0;False;RECORRENTE;ELIANE;True;False;* 50% via PIX hoje (09/04): R$ 4.719,60/ 50% via PIX em 16/04: R$ 4.719,60;ASSINADO
+maio_26;E20;20.0;MARIA DONDOCA;11040.0;11040.0;VILA VELHA;Moda e Vestuário;Fora do target;0.0;False;NOVO;BRUNA;True;False;* 50% via PIX em 16/04: R$ 4.719,60;ASSINADO
+maio_26;L03;50.0;KIMIKA OFICIAL;30000.0;30000.0;MINAS GERAIS;Moda e Vestuário;Fora do target;0.0;False;NOVO;BRUNA;False;True;10% DE ENTRADA E O RESTANTE PARCELADO EM ATÉ 6X SEM JUROS;ASSINADO
+maio_26;C04;16.0;INTERFACE JEANS ;8832.0;8832.0;VIANA;Outros;Fora do target;0.0;False;NOVO;ELIANE;False;False;;ASSINADO
+maio_26;A22 ;12.0;LAÇOS DOURADO;6624.0;6624.0;RJ;Moda e Vestuário;Fora do target;0.0;False;RECORRENTE;ELIANE;False;False;;ASSINADO
+maio_26;E24 ;20.0;Patricia Lenzi;8280.0;11040.0;CARIACICA;Moda e Vestuário;Target 1;0.0;False;RECORRENTE;ELIANE;False;True;10X NO CARTÃO SEM ENTRADA;ASSINADO
+maio_26;A14;12.0;My Love Papelaria;6624.0;6624.0;NÃO INFORMADA;Outros;Fora do target;0.0;False;RECORRENTE;ELIANE;True;False;PIX COM 5% DE DESCONTO;ASSINADO
+maio_26;G09;20.0;Mavi Store ;10488.0;11040.0;SANTA LEOPOLDINA;Moda e Vestuário;Fora do target;0.0;False;RECORRENTE;ELIANE;False;True;10% DE ENTRADA E O RESTANTE PARCELADO EM ATÉ 6X SEM JUROS 28/04;ASSINADO
+maio_26;H18;12.0;BIA MAGIA;6624.0;6624.0;SAO MATEUS;Moda e Vestuário;Fora do target;0.0;False;RECORRENTE;ELIANE;False;True;10% DE ENTRADA E O RESTANTE PARCELADO EM ATÉ 6X SEM JUROS 20/04;ASSINADO
+maio_26;A29;12.0;MOANE AMORIM ;6624.0;6624.0;VITORIA;Acessórios e Joias;Fora do target;0.0;False;RECORRENTE;ELIANE;False;True;10% DE ENTRADA E O RESTANTE PARCELADO EM ATÉ 6X SEM JUROS;ASSINADO
+maio_26;EX11 + C01 (EX11);32.0;THE STORE;20350.4;23036.8;VITORIA;Moda e Vestuário;Fora do target;0.0;False;RECORRENTE/NOVO;ELIANE;False;False;;ASSINADO
+maio_26;H12 (A17 + A25);24.0;Emporio de malhas ;13248.0;13248.0;VITORIA;Calçados;Fora do target;0.0;False;NOVO;ELIANE;False;False;;ASSINADO
+maio_26;B01;15.0;REAÇÃO SPORTS;8280.0;8280.0;RJ;Moda e Vestuário;Fora do target;0.0;False;NOVO;ELIANE;False;True;10% DE ENTRADA E O RESTANTE PARCELADO EM ATÉ 6X SEM JUROS 28/04;ASSINADO
+maio_26;C52;16.0;Vicah ;5000.0;8832.0;RJ;Moda e Vestuário;Fora do target;0.0;False;RECORRENTE;ELIANE;True;True;PAGAR 1 PARCELA NO PIX NA SEXTA;ASSINADO
+maio_26;A30;24.0;LAÇOS DOURADO;6624.0;13248.0;RJ;Moda e Vestuário;Fora do target;0.0;False;RECORRENTE;ELIANE;False;False;;ASSINADO
+maio_26;EX34;16.0;MARIANA VERONEZ ESTETICA;11518.4;11518.4;VITORIA;Beleza e Saúde;Target 2;0.0;False;NOVO;ELIANE;False;False;;ASSINADO
+maio_26;H09;112.0;VANS;;0.0;NÃO INFORMADA;Outros;;0.0;False;RECORRENTE;NÃO INFORMADO;False;False;;ASSINADO
+maio_26;B12;15.0;VIA SOL CALÇADOS;8280.0;8280.0;MG;Calçados;Fora do target;0.0;False;RECORRENTE;ELIANE;False;False;;ASSINADO
+maio_26;C29 ;16.0;Vida Bella;8059.2;8059.2;VILA VELHA;Moda e Vestuário;Fora do target;0.0;False;RECORRENTE;ELIANE;False;True;10% DE ENTRADA E O RESTANTE PARCELADO EM ATÉ 6X SEM JUROS;ASSINADO
+maio_26;E01;20.0;VITORIA CAVALHO MODA FITNESS;10074.0;10074.0;VILA VELHA;Outros;Fora do target;0.0;False;RECORRENTE;ELIANE;False;True;10% DE ENTRADA E O RESTANTE PARCELADO EM ATÉ 6X SEM JUROS;ASSINADO
+maio_26;EX25 - A02 (EX25);28.0;VOLKERT JOIAS (Quality Joias);18142.4;18142.4;SERRA;Outros;Fora do target;0.0;False;RECORRENTE;ELIANE;False;True;10% DE ENTRADA E O RESTANTE PARCELADO EM ATÉ 6X SEM JUROS;ASSINADO
+maio_26;H43;15.0;MANOLITA;;0.0;VITORIA;Calçados;Fora do target;12.0;True;RECORRENTE;ELIANE;False;False;12% DE COMISSÃO SEM MINIMO GARANTIDO;ASSINADO
+maio_26;H44;12.0;MedicFisio saúde e bem-estar ;5000.0;5000.0;NÃO INFORMADA;Outros;;0.0;False;NOVO;ELIANE;False;False;;ASSINADO
+outubro_25;H34;20.0;MAHALO STREET;9600.0;9600.0;VILA VELHA;Moda e Vestuário;;0.0;False;NOVO;ELIANE;False;True;Passar o Cartão com todo o valor 16/09;ASSINADO
+outubro_25;H47;20.0;MAHALO STREET;3000.0;9600.0;VILA VELHA;Moda e Vestuário;;0.0;False;NOVO;ELIANE;False;True;PAGAMENTO NO CREDITO EM 1X;ASSINADO
+outubro_25;C38;16.0;ATBS;7680.0;7680.0;VILA VELHA;Moda e Vestuário;;0.0;False;RECORRENTE;ELIANE;True;False;A vista 5% de desconto ( PIX);ASSINADO
+outubro_25;P21;20.0;LAÇOS DA ANTONELLA;10032.0;10560.0;LINHARES;Acessórios e Joias;;0.0;False;RECORRENTE;PRISCILA;True;False;10% de sinal até 23/05 e o restante até 31/07 no pix;ASSINADO
+outubro_25;A03;12.0;LEBANA ACESSÓRIOS;5256.0;5256.0;VILA VELHA;Acessórios e Joias;;1.2;True;RECORRENTE;PRISCILA;False;True;10% de entrada até 23/05 e o restante até 10/07;ASSINADO
+outubro_25;EX25 - A02 (EX25);28.0;VOLKERT JOIAS (Quality Joias);15776.0;15776.0;VILA VELHA;Acessórios e Joias;;0.0;False;RECORRENTE;PRISCILA;False;True;10% de sinal até 23/05 e o restante em 6x no cartão até 10/06;ASSINADO
+outubro_25;B01;15.0;TURMALINA;7200.0;7200.0;ALEGRE;Acessórios e Joias;;0.0;False;RECORRENTE;ELIANE;True;False;PAGAMENTO A VISTA 5% DESCONTO 20/09;ASSINADO
+outubro_25;C27;16.0;ANA GABI;7680.0;7680.0;GUARAPARI;Acessórios e Joias;;0.0;False;RECORRENTE;PRISCILA;False;True;10% DE ENTRADA, DIFERENÇA EM 6X NO CARTÃO;ASSINADO
+outubro_25;C36;16.0;AÇUCENA JOIAS (LIRIOS);7296.0;7680.0;VITORIA;Acessórios e Joias;;0.0;False;RECORRENTE;PRISCILA;False;False;10% de sinal e o restante até 30/07;ASSINADO
+outubro_25;H13 (C19-C18);32.0;LUNE DI ORO;14016.0;14016.0;RIO NOVO DO SUL;Acessórios e Joias;;0.0;False;RECORRENTE;PRISCILA;False;True;10% de sinal e o restante parcelado em 6x no dia 30/07;ASSINADO
+outubro_25;H25 (A+A26+A);36.0;ARITANA;16416.0;17280.0;GUARAPARI;Acessórios e Joias;;0.0;False;RECORRENTE;PRISCILA;False;True;10% de sinal e o restante no boleto até 30/07;ASSINADO
+outubro_25;C06;16.0;FLORENTE JOIAS;5760.0;7680.0;CACHOEIRO DE ITAPEMIRIM;Acessórios e Joias;;0.0;False;RECORRENTE;ELIANE;False;True;10% de entrada e a diferença parcelado em 10X;ASSINADO
+outubro_25;P07;30.0;BELLAGIO;15840.0;15840.0;VITORIA;Outros;;0.0;False;NOVO;ELIANE;False;True;10% DE ENTRADA (PAGAMENTO DIA 03/09) DIFERENÇA PARCELADO EM 6x;ASSINADO
+outubro_25;G05;20.0;QUATRE;9600.0;9600.0;VITORIA;Calçados;RECORRENTE;0.0;False;RECORRENTE;ELIANE;False;True;10% de entrada e a diferença em 6x;ASSINADO
+outubro_25;B12;15.0;VIA SOL CALÇADOS;6840.0;7200.0;BELO HORIZONTE;Calçados;;0.0;False;RECORRENTE;PRISCILA;False;True;10% de sinal até 23/05 e o restante em 6x no cartão até o dia 30/07;ASSINADO
+outubro_25;G03+ E25 (H31);50.0;ART PÉ CALÇADOS;21900.0;22740.0;BARRA DE SAO FRANCISCO;Calçados;;0.0;False;RECORRENTE;PRISCILA;False;False;10% de sinal e o restante até 30/07;ASSINADO
+outubro_25;G07 ;30.0;LE CUT;3344.22;14400.0;SP;Calçados;;0.0;False;NOVO;ELIANE;False;False;10% de Comissão;ASSINADO
+outubro_25;L03;50.0;LOS COMPADRES;15000.0;25440.0;CARIACICA;Moda e Vestuário;;0.0;False;RECORRENTE;PRISCILA;False;True;10% de sinal e o restante parcelado em 6x no cartão;ASSINADO
+outubro_25;D02;18.0;HAUS ;8208.0;8640.0;VILA VELHA;Casa e Decoração;;0.0;False;RECORRENTE;PRISCILA;False;True;Sinal de 10% até 23/05 e o restante em 6x no cartão até 30/08;ASSINADO
+outubro_25;EX07 ;36.0;FIRST CLASS;21420.0;22536.0;SERRA;Casa e Decoração;;0.0;False;RECORRENTE;PRISCILA;False;True;10% de entrada até 23/05 e o restante até 30/06;ASSINADO
+outubro_25;C47;16.0;PHONE PRIME;7680.0;7680.0;SERRA;Outros;;0.0;False;RECORRENTE;ELIANE;False;True;10$ DE ENTRADA (30/08) DIFERENÇA 6X NO CARTÃO;ASSINADO
+outubro_25;EX22;20.0;DEFINIT COSMÉTICOS;12520.0;12520.0;SERRA;Beleza e Saúde;Novo;0.0;False;NOVO;ELIANE;False;True;10% DE ENTRADA DIFERENÇA EM 6X 30/09;ASSINADO
+outubro_25;H07;400.0;LOJAS PIERRE;80000.0;80000.0;VILA VELHA;Beleza e Saúde;;0.0;False;RECORRENTE;ELIANE;False;False;80 mil de Minimo garantido e 8% de Comissão;ASSINADO
+outubro_25;A14;12.0;MUNDO ALLORA;5760.0;5760.0;ICONHA;Beleza e Saúde;;0.0;False;RECORRENTE;PRISCILA;False;True;10% de sinal e o restante em 6x no cartão;ASSINADO
+outubro_25;H35;20.0;ROOM DECOR;9600.0;9600.0;VITORIA;Moda e Vestuário;;0.0;False;RECORRENTE;ELIANE;False;True;10% de entrada diferença em 6X 30/10;ASSINADO
+outubro_25;A34;12.0;MAIS SABOR DOCES CASEIROS;5760.0;5760.0;VILA VELHA;Outros;;0.0;False;RECORRENTE;ELIANE;False;True;10% DE ENTRADA RESTANTE EM 6x ( pagamento da entrada dia 20/08 enviar o link de pagamento;ASSINADO
+outubro_25;C56;16.0;SABOR NAS MONTANHAS;7680.0;7680.0;VITORIA;Outros;;0.0;False;RECORRENTE;ELIANE;False;True;10% de entrada e diferença em 6x (pagamento di 30/08);ASSINADO
+outubro_25;E30;20.0;QUERO MAIS DOCES;9600.0;9600.0;CAMPINAS SP;Outros;;0.0;False;NOVO;ELIANE;True;True;10% de entrada (17/09 pix) Diferença em 6X ( 20/09 pix);ASSINADO
+outubro_25;P12;16.0;DELEITES DOCERIA ;8025.6;8448.0;SERRA;Outros;;0.0;False;RECORRENTE;ELIANE;False;False;10% de sinal e o restante até 30/07;ASSINADO
+outubro_25;EX08+ EX40 + EX41;60.0;MOVEON ESPORTE;28800.0;37560.0;VITORIA;Esporte e Lazer;;0.0;False;RECORRENTE;PRISCILA;True;True;Sinal de R$ 2.880,00 até 23/05 e 8 parcelas no pix de 15/15 dias;ASSINADO
+outubro_25;H28 (EX23C53C54C55);48.0;APPROUVE;25000.0;24999.84;SP;Outros;;0.0;False;NOVO;ELIANE;False;True;10% de entrada e parcelado em 6x 20/10;ASSINADO
+outubro_25;H46;68.0;COLCCI K.E;32640.0;32640.0;GOIAS;Outros;;0.0;False;NOVO;ELIANE;True;False;PAGAMENTO A VISTA;ASSINADO
+outubro_25;H08;180.0;AREZZO;0.0;0.0;CACHOEIRO DE ITAPEMIRIM;Outros;;0.0;False;NOVO;VICTOR;True;False;10% de sinal e o restante até 30/07 no pix com 5% de desconto;ASSINADO
+outubro_25;H05;400.0;AKKO SPORT;45145.67;30000.0;NÃO INFORMADA;Outros;;0.0;False;NOVO;PRISCILA;False;False;10% de Comissão e 30 mil de minimo garantido;ASSINADO
+outubro_25;H09;180.0;VANS;0.0;0.0;CARIACICA;Outros;;0.0;False;;VICTOR;False;False;;ASSINADO
+outubro_25;H36;180.0;ACOSTAMENTO;0.0;0.0;ITAJAI/SP;Outros;;0.0;False;;VICTOR;False;False;;ASSINADO
+outubro_25;H33;180.0;ARAMIS;0.0;0.0;NÃO INFORMADA;Outros;;0.0;False;NOVO;VICTOR;False;False;10% de sinal do mínimo garantido e 50% dia 20/06 e 50% 20/07 (10% de comissão);ASSINADO
+outubro_25;H45;82.0;COLCCI AMC;39360.0;39360.0;NÃO INFORMADA;Outros;;0.0;False;;VICTOR;False;False;;ASSINADO
+outubro_25;C37;16.0;SEMPRE BELISSIMA;7296.0;7680.0;NOVA FRIBURGO;Acessórios e Joias;;0.0;False;RECORRENTE;PRISCILA;False;True;10% de sinal até 23/05 e o restante em 6x no cartão até 10/06;ASSINADO
+outubro_25;C48;16.0;DONNA BIJU;7296.0;7680.0;VITORIA;Beleza e Saúde;;0.0;False;RECORRENTE;PRISCILA;False;True;10% de sinal até 23/05 e o restante em 6x no cartão até 30/07;ASSINADO
+outubro_25;E27;20.0;JOCKER SOCKER;9600.0;9600.0;PORTO ALEGRE - RS;Outros;;0.0;False;NOVO;ELIANE;False;True;10% de entrada diferença em 10/10;ASSINADO
+outubro_25;A16;12.0;RENDA-SE LINGERIE;5472.0;5760.0;VITORIA;Moda e Vestuário;;0.0;False;RECORRENTE;PRISCILA;False;False;10% de sinal até 23/05 e o restante até 30/07;ASSINADO
+outubro_25;EX05 ;45.0;ISADORA DUNCAN (procuração) (N tem desc a vista);19985.0;19985.0;VITORIA;Moda e Vestuário;;0.0;False;RECORRENTE;ELIANE;False;True;10% de entrada Pagamento dia 20/09 diferença em 6X;ASSINADO
+outubro_25;EX33;16.0;TT LOVE LINGERIE;9515.2;10016.0;VITORIA;Moda e Vestuário;;0.0;False;RECORRENTE;PRISCILA;False;True;10% de sinal e o restante até 15/07 no cartão em 6x;ASSINADO
+outubro_25;H17 (A11-C30);28.0;NICKS MODA INTIMA;12768.0;13440.0;SERRA;Moda e Vestuário;;0.0;False;RECORRENTE;PRISCILA;False;False;10% de sinal até 23/05 e o restante até 15/07;ASSINADO
+outubro_25;EX38 + EX39 (EX38);40.0;BORANA;21800.0;21800.0;SAO MATEUS;Moda e Vestuário;;0.0;False;RECORRENTE;ELIANE;False;True;10% DE ENTRADA DIFERENÇA EM 6X ( ENTRADA DIA 30/08);ASSINADO
+outubro_25;L01 (A20-P04-A28-P05);60.0;COLCHOLANDIA COLCHOES;30528.0;30528.0;VILA VELHA;Moda e Vestuário;;0.0;False;RECORRENTE;ELIANE;True;False;5% DE DESCONTO ( Pagamento dia 30/08);ASSINADO
+outubro_25;H26 (F04F07P13P14);100.0;PRIVILEGE COLCHÕES;46000.0;46000.0;SERRA;Moda e Vestuário;;0.0;False;RECORRENTE;PRISCILA;False;False;;ASSINADO
+outubro_25;L02 (C49-P16);40.0;JEQUITIBA;20352.0;20352.0;LINHARES;Moda e Vestuário;;0.0;False;RECORRENTE;PRISCILA;False;False;;ASSINADO
+outubro_25;EX17 + EX18 (EX17);24.0;D MADEIRA (JEQUITIBA);14272.8;15024.0;LINHARES;Moda e Vestuário;;0.0;False;RECORRENTE;PRISCILA;False;False;10% de sinal até 23/05 e o restante até 30/09;ASSINADO
+outubro_25;A12+A13;24.0;PANELAS ULTRA PREMIUM OUTLET;11520.0;11520.0;SUMARE-SP;Moda e Vestuário;NÃO;0.0;False;NOVO;PRISCILA;True;False;PAGAMENTO TOTAL ATÉ DIA 15/10 NO PIX;ASSINADO
+outubro_25;EX42;20.0;PANELAS CASA LAR;9600.0;9600.0;MG;Moda e Vestuário;;0.0;False;NOVO;ELIANE;True;False;Pagamento a vista no Pix;ASSINADO
+outubro_25;EX20;20.0;SACARIA F BATISTA;10849.0;11420.0;CARIACICA;Moda e Vestuário;;0.0;False;RECORRENTE;PRISCILA;False;True;10% de sinal até 23/05 e o restante em 6x no cartão até dia 05/09;ASSINADO
+outubro_25;E22;20.0;COUNTRY VILLE;9600.0;9600.0;CARIACICA;Moda e Vestuário;;0.0;False;RECORRENTE;ELIANE;False;True;10% DE ENTRADA DIFERENÇA EM 6X. PAGAMENTO DIA 30/08;ASSINADO
+outubro_25;A29;12.0;QUICKLY KIDS;5472.0;5760.0;VILA VELHA;Moda e Vestuário;;0.0;False;RECORRENTE;PRISCILA;False;False;10% de sinal até 23/05 e o restante até 30/07;ASSINADO
+outubro_25;H12 (A17 + A25);24.0;SÓ JEANS;11016.0;11016.0;NÃO INFORMADA;Moda e Vestuário;RECORRENTE;0.0;False;RECORRENTE;PRISCILA;False;False;;ASSINADO
+outubro_25;F02;25.0;DELITO CASUAL (procuração);10950.0;10950.0;VITORIA;Moda e Vestuário;;0.0;False;RECORRENTE;PRISCILA;False;True;10% de entrada até 23/05 e o restante em 6x no cartão até 15/09;ASSINADO
+outubro_25;C03;16.0;ALTERAÇÃO ;7008.0;7008.0;DOMINGOS MARTINS;Moda e Vestuário;;0.0;False;RECORRENTE;PRISCILA;False;False;10% de sinal pago dia 26/05, sem direito aso benefícios e o restante até 30/07;ASSINADO
+outubro_25;C43;16.0;RB STORE;4500.0;7680.0;VILA VELHA;Moda e Vestuário;;0.0;False;RECORRENTE;ELIANE;False;True;10X NO CARTÃO;ASSINADO
+outubro_25;F01 ;25.0;NOITRE;8000.0;12000.0;MARECHAL FLORIANO;Moda e Vestuário;;0.0;False;RECORRENTE;ELIANE;False;True;PAGAMENTO NO CARTÃO PARCELAD EM 6X SEM ENTRADA;ASSINADO
+outubro_25;EX29 + EX30 (EX29);32.0;AÇUCAR MORENO;20032.0;20032.0;VILA VELHA;Moda e Vestuário;;0.0;False;RECORRENTE;ELIANE;False;False;QUITAR TODA DIVIDA ATÉ O DIA 03/10;ASSINADO
+outubro_25;H01;79.0;MARCI & ALMA;37920.0;37920.0;COLATINA;Moda e Vestuário;;0.0;False;RECORRENTE;PRISCILA;False;True;10% de sinal dia 23/05 e o restante em 6x no cartão até 31/08;ASSINADO
+outubro_25;H10 (C21+C22);32.0;BENDITA CAROLA;14592.0;15360.0;CARIACICA;Moda e Vestuário;;0.0;False;RECORRENTE;PRISCILA;False;True;10% de entrada até 23/05 e o restante em 6x no cartão até 06/06;ASSINADO
+outubro_25;A33;12.0;DI MARCA;5760.0;5760.0;SERRA;Moda e Vestuário;;0.0;False;NOVO;ELIANE;False;True;10% de entrada, diferença em 6x (10/10);ASSINADO
+outubro_25;B08;15.0;ADORO MODA E ARTE;7200.0;7200.0;SERRA;Moda e Vestuário;;0.0;False;RECORRENTE;ELIANE;False;True;10% de entrada diferença parcelada em 6X ( 10/09 - passar em 2 cartoes);ASSINADO
+outubro_25;B10;15.0;LIMÃO DOCE;7200.0;7200.0;VILA VELHA;Moda e Vestuário;;0.0;False;NOVO;ELIANE;False;True;10% de entrada, DIFERENÇA EM 6X ( Ja pode enviar o link);ASSINADO
+outubro_25;C17;16.0;LIBERATO;7680.0;7680.0;RJ;Moda e Vestuário;;0.0;False;NOVO;ELIANE;False;True;10% de entrada diferença parcelado em 6X ( Enttada 10/09);ASSINADO
+outubro_25;C31;16.0;Stilo Plus;7680.0;7680.0;VITORIA;Moda e Vestuário;;0.0;False;RECORRENTE;ELIANE;False;True;10% DE ENTRADA RESTANTE EM 6x (10% de entrada dia 15/09 e passar o cartão no dia 29/09 das parcelas);ASSINADO
+outubro_25;C44;16.0;FLORABELLA RIO;7008.0;7008.0;SAO JOAO DE MERITI;Moda e Vestuário;;0.0;False;RECORRENTE;PRISCILA;False;True;10% de sinal até 23/05 e o restante em 6x no cartão até 30/07;ASSINADO
+outubro_25;C46;16.0;IN FASHION;7296.0;7680.0;VILA VELHA;Moda e Vestuário;;0.0;False;RECORRENTE;PRISCILA;False;True;10% de sinal até 23/05 e o restante em 6x no cartão até 30/07;ASSINADO
+outubro_25;E02 ;20.0;DRICA MORENA;9120.0;9600.0;VILA VELHA;Moda e Vestuário;;0.0;False;RECORRENTE;PRISCILA;False;True;10% de sinal até 23/05 e o restante em 6x no cartão até 10/09;ASSINADO
+outubro_25;E03;20.0;LA DORA;9600.0;9600.0;VILA VELHA;Moda e Vestuário;;0.0;False;RECORRENTE;PRISCILA;False;True;10% DE ENTRADA DIFERENÇA EM 6x;ASSINADO
+outubro_25;E04;20.0;ALPHA;9600.0;9600.0;VILA VELHA;Moda e Vestuário;;0.0;False;RECORRENTE;ELIANE;False;True;10% DE ENTRADA DIFERENÇA EM 6x;ASSINADO
+outubro_25;E06;20.0;IZAURA;9120.0;9600.0;COLATINA;Moda e Vestuário;;0.0;False;RECORRENTE;PRISCILA;False;True;10% de entrada até 23/05 e o restante até 30/08;ASSINADO
+outubro_25;E12;20.0;SUAVE ELEGÂNCIA;8760.0;8760.0;SERRA;Moda e Vestuário;;0.0;False;RECORRENTE;PRISCILA;False;True;Sinal de 10% até 23/05 e o restante em 6x no cartão até 05/08;ASSINADO
+outubro_25;E19;20.0;BUTTERFLY;9600.0;9600.0;VILA VELHA;Moda e Vestuário;;0.0;False;NOVO;ELIANE;False;True;10% de Entrada e a diferença em 6X Pagamento 30/08;ASSINADO
+outubro_25;E20;20.0;LINDA MODAS;9600.0;9600.0;CARIACICA;Moda e Vestuário;;0.0;False;NOVO;ELIANE;False;True;Entrada de 10% diferença em 10X no cartão;ASSINADO
+outubro_25;E26;20.0;BASIC OUTLET;9600.0;9600.0;CARIACICA;Moda e Vestuário;;0.0;False;RECORRENTE;ELIANE;False;True;10% de entrada diferença em 6X ( 20/09);ASSINADO
+outubro_25;E29;20.0;VICAH;9600.0;9600.0;BOM JARDIM;Moda e Vestuário;;0.0;False;RECORRENTE;ELIANE;True;False;PIX COM 5% DE DESCONTO;ASSINADO
+outubro_25;EX19 + C45 (EX19);32.0;DIFERENZZA;15336.8;16144.0;VILA VELHA;Moda e Vestuário;;0.0;False;RECORRENTE;PRISCILA;False;True;10% de sinal até 23/05 e o restante em 6x no cartão até 30/07;ASSINADO
+outubro_25;P20 ;20.0;BRISA STORE;8000.0;10560.0;RJ;Moda e Vestuário;;0.0;False;RECORRENTE;ELIANE;False;True;10X NO CARTÃO PASSAR CARTÃO AO PEGAR O kIT;ASSINADO
+outubro_25;H15 (E09 +E10);40.0;OUTLET VIP + (vip blue);17592.0;17688.0;NÃO INFORMADA;Moda e Vestuário;;0.0;False;RECORRENTE;PRISCILA;False;True;Sinal de 10% até 23/05 e o restante em 6x no cartão até 30/07;ASSINADO
+outubro_25;P08+P09 (P08);50.0;HELP;26400.0;26400.0;VITORIA;Moda e Vestuário;;0.0;False;RECORRENTE;ELIANE;False;True;10% de entrada (10/09. diferença em 6x no cartão);ASSINADO
+outubro_25;A31 ;12.0;ARDENNA FITNESS;5760.0;5760.0;FRIBURGO;Moda e Vestuário;;0.0;False;NOVO;ELIANE;False;True;10% DE ENTRADA, DIFERENÇA EM 6x  ( PAGAMENTO 26/08);ASSINADO
+outubro_25;C04;16.0;LOTUS FITWEAR;7680.0;7680.0;VITORIA;Moda e Vestuário;;0.0;False;RECORRENTE;ELIANE;False;True;PARCELADO EM 10x ( ENTRADA 10/09);ASSINADO
+outubro_25;C40;16.0;REINVENTARE ;7680.0;7680.0;VILA VELHA;Moda e Vestuário;;0.0;False;RECORRENTE;PRISCILA;False;False;10% de sinal e o restante até 30/07;ASSINADO
+outubro_25;C51;16.0;TILT;7680.0;7680.0;VILA VELHA;Moda e Vestuário;;0.0;False;RECORRENTE;PRISCILA;False;True;10% DE ENTRADA, DIFERENÇA EM 10X ( PAGAMENTO 20/09);ASSINADO
+outubro_25;E01;20.0;VITORIA CAVALHO MODA FITNESS;8760.0;8760.0;VILA VELHA;Moda e Vestuário;;0.0;False;RECORRENTE;PRISCILA;False;True;10% de entrada até 23/05 e o restante até 20/07;ASSINADO
+outubro_25;EX09;24.0;AZ FITNESS;15024.0;15024.0;GUARAPARI;Moda e Vestuário;;0.0;False;NOVO;ELIANE;False;True;10% DE ENTRADA( PAGAMENTO DIA 30/08) DIFERENÇA EM 6X;ASSINADO
+outubro_25;C12;16.0;PIMENTA CHEIRO FITNESS;7008.0;7008.0;NOVA FRIBURGO;Moda e Vestuário;;0.0;False;RECORRENTE;PRISCILA;False;True;R$ 1.008,00 de sinal até 23/05 e o restante em 6x no cartão até 15/08;ASSINADO
+outubro_25;EX02  ;;MAGIA DO MAR ;15000.0;16400.0;SERRA;Moda e Vestuário;;0.0;False;RECORRENTE;ELIANE;False;True;10% DE ENTRADA E O RESTANTE PARCELADO EM ATÉ 6X SEM JUROS ( Entrada 30/09);ASSINADO
+outubro_25;EX11 + C01 (EX11);32.0;SINAL VERDE;17696.0;17696.0;LINHARES;Moda e Vestuário;;0.0;False;RECORRENTE;ELIANE;False;True;10% de Entrada, pagamento dia 10/09 diferença no cartão em 10X ;ASSINADO
+outubro_25;H24 (C23+C24);32.0;BMOOD;14592.0;15360.0;VILA VELHA;Moda e Vestuário;RECORRENTE;0.0;False;RECORRENTE;PRISCILA;False;False;10% de sinal até 23/05 e o restante até 30/08;ASSINADO
+outubro_25;E18;20.0;MARLUCE MODA FEM.;9120.0;9600.0;LEOPOLDINA;Moda e Vestuário;;0.0;False;RECORRENTE;PRISCILA;False;False;10% de sinal até 23/05 e o restante até 30/07;ASSINADO
+outubro_25;A32;12.0;CORAÇÃO DÁ INDIA;5760.0;5760.0;MG;Moda e Vestuário;;0.0;False;NOVO;ELIANE;True;False;5% DE DESCONTO A  VISTA;ASSINADO
+outubro_25;C10;16.0;MANIA DE CAROL;7296.0;7680.0;RIO DE JANEIRO;Moda e Vestuário;RECORRENTE;0.0;False;RECORRENTE;PRISCILA;False;False;10% de sinal e o restante até 30/07;ASSINADO
+outubro_25;H40 (C25 +C26);32.0;EMPORIO NACIONAL (Antonita/Saia de Chita);14304.0;14304.0;LINHARES;Moda e Vestuário;;0.0;False;RECORRENTE;PRISCILA;False;True;10% de entrada até 23/05 e o restante em 6x no cartão até 25/07;ASSINADO
+outubro_25;A19;12.0;A PATOTINHA KIDS;5256.0;5760.0;VILA VELHA;Moda e Vestuário;;0.0;False;RECORRENTE;PRISCILA;False;True;10% de entrada até 23/05 e o restante até 10/09;ASSINADO
+outubro_25;C39;16.0;NANA KIDS;7008.0;7008.0;VITORIA;Moda e Vestuário;;0.0;False;RECORRENTE;PRISCILA;False;True;10% de sinal até 23/05 e o restante em 6x no cartão até 30/07;ASSINADO
+outubro_25;E11;20.0;KIDS UP;9120.0;9600.0;VITORIA;Moda e Vestuário;;0.0;False;RECORRENTE;PRISCILA;False;False;10% de sinal até 23/05 e o restante até 30/07;ASSINADO
+outubro_25;E16;20.0;CIRANDA BABY;9600.0;9600.0;VITORIA;Moda e Vestuário;;0.0;False;RECORRENTE;ELIANE;False;True;10% de entrada, diferença em 6X ( entrada dia 20/08 enviar link da diferença);ASSINADO
+outubro_25;F05 ;25.0;2B MODA ÍNTIMA;11400.0;12000.0;LINHARES;Moda e Vestuário;RECORRENTE;0.0;False;RECORRENTE;PRISCILA;False;False;10% de sinal e o restante até 30/07;ASSINADO
+outubro_25;E23;20.0;ALTA SERRA INDUSTRIA;9600.0;9600.0;SAO GABRIEL DA PALHA;Moda e Vestuário;;0.0;False;NOVO;ELIANE;True;False;PAGAMENTO  A VISTA DIA 17/10;ASSINADO
+outubro_25;C11;16.0;RAÍZES CAPIXABA MULTIMARCAS;7176.0;7176.0;VILA VELHA;Moda e Vestuário;;0.0;False;RECORRENTE;PRISCILA;False;True;10% de sinal até 23/05 e o restante em 6x no cartão até 15/08;ASSINADO
+outubro_25;C41;16.0;FOOUND FND;7296.0;7680.0;VILA VELHA;Moda e Vestuário;;0.0;False;RECORRENTE;PRISCILA;False;True;10% de sinal até 30/05 e o restante em 6x no cartão até 10/09;ASSINADO
+outubro_25;G09;30.0;OLOTIPO;14400.0;14400.0;VITORIA;Moda e Vestuário;;0.0;False;NOVO;PRISCILA;False;True;10% de entrada passar Cartão 30/09 da diferença);ASSINADO
+outubro_25;P17 ;36.0;EMPORIO MAIA;19008.0;19008.0;SERRA;Moda e Vestuário;;0.0;False;RECORRENTE;PRISCILA;False;True;10% de sinal até 23/05 e o restante em 6x no cartão até 10/09;ASSINADO
+outubro_25;C35;16.0;RB STORE;7680.0;7680.0;VILA VELHA;Moda e Vestuário;;0.0;False;RECORRENTE;ELIANE;False;True;10% DE ENTRADA E O RESTANTE PARCELADO EM ATÉ 6X SEM JUROS ( Entrada dia 20/08 enviar link da diferença);ASSINADO
+outubro_25;E07;20.0;PRAIA;9120.0;9600.0;VITORIA;Moda e Vestuário;;0.0;False;RECORRENTE;PRISCILA;True;True;10% de entrada até 23/05 e o restante no pix dias: 30/07, 30/08 e 15/10;ASSINADO
+outubro_25;E08;20.0;ANOMALYA;9600.0;9600.0;VILA VELHA;Moda e Vestuário;;0.0;False;RECORRENTE;ELIANE;False;True;10% de entrada e a diferença em 6X ( Entrada dia 26/08 enviar o link das parcelas);ASSINADO
+outubro_25;E14;20.0;CASA ERMELINO;9120.0;9600.0;VITORIA;Moda e Vestuário;;0.0;False;RECORRENTE;PRISCILA;False;False;10% de sinal até 23/05 e o restante até 30/07;ASSINADO
+outubro_25;EX03-EX04 (EX03);45.0;LEHUA;26671.0;28170.0;VILA VELHA;Moda e Vestuário;;0.0;False;RECORRENTE;PRISCILA;False;True;10% de sinal até 23/05 e o restante em 6x no cartão até 30/08;ASSINADO
+outubro_25;EX12+C15+C16 (EX12);48.0;FLOREST ;24107.2;25376.0;VILA VELHA;Moda e Vestuário;;0.0;False;RECORRENTE;PRISCILA;False;True;10% de sinal até 23/05 e o restante até 30/07 parcelado em 3x;ASSINADO
+outubro_25;EX21;30.0;RAIZES;16273.5;17130.0;VILA VELHA;Moda e Vestuário;;0.0;False;RECORRENTE;PRISCILA;False;True;10% de sinal até 23/05 e o restante em 6x no cartão até 15/08;ASSINADO
+outubro_25;G01;30.0;BOSKE BRASIL;14400.0;14400.0;VILA VELHA;Moda e Vestuário;;0.0;False;RECORRENTE;PRISCILA;False;False;10% de sinal até 23/05 e o restante até 30/07;ASSINADO
+outubro_25;H21 (C32-C33);32.0;OVERFLY E FLYCOMPANY;14592.0;15360.0;VILA VELHA;Moda e Vestuário;;0.0;False;RECORRENTE;PRISCILA;False;False;10% de sinal até 23/05 e o restante até 30/07;ASSINADO
+outubro_25;P02 - P03 (P02);48.0;KONYK;24076.8;25344.0;SERRA;Moda e Vestuário;;0.0;False;RECORRENTE;PRISCILA;False;True;10% de sinal até 23/05 e o restante em 6x no cartão até 15/07;ASSINADO
+outubro_25;A21;12.0;TAPETES DO JUAREZ;5472.0;5760.0;SERRA;Moda e Vestuário; ;0.0;False;RECORRENTE;PRISCILA;False;False;10% de sinal até 23/05 e o restante até 30/07;ASSINADO
+outubro_25;E13;20.0;AMAR BEACHWEAR;9120.0;9600.0;VILA VELHA;Moda e Vestuário;;0.0;False;RECORRENTE;PRISCILA;False;True;Sinal de 10% até 23/05 e o restante em 6x no cartão até 20/07;ASSINADO
+outubro_25;EX37;24.0;LES ELYSEES;15024.0;15024.0;CARIACICA;Moda e Vestuário;;0.0;False;RECORRENTE;ELIANE;False;True;10% DE ENTRADA DIFERENÇA PARCELADO EM 6X (PAGAMENTO DA ENTRADA 30/08;ASSINADO
+outubro_25;P06;24.0;KAIRÓS MULTIMARCAS;12672.0;12672.0;SERRA;Moda e Vestuário;;0.0;False;RECORRENTE;ELIANE;False;True;10% de entrada, diferença em 6x ( 20/10);ASSINADO
+outubro_25;A01;12.0;MODATIVA MULTIMARCAS;5256.0;5256.0;SERRA;Moda e Vestuário;RECORRENTE;0.0;False;RECORRENTE;PRISCILA;False;False;10% de sinal até 23/05 e o restante até 30/07;ASSINADO
+outubro_25;A06;12.0;MAVER MODAS;5256.0;5256.0;CARIACICA;Moda e Vestuário;;0.0;False;RECORRENTE;PRISCILA;False;True;10% de entrada até 23/05 e o restante até 10/08;ASSINADO
+outubro_25;A09;12.0;VIDA BELLA;4500.0;5760.0;VILA VELHA;Moda e Vestuário;;0.0;False;RECORRENTE;ELIANE;False;True;PASSAR CARTÃO  EM 10X DIA 18 NO DOMINGO NO PAVILHÃO CONDIÇÃO DIFERENCIADA DE VACANCIA;ASSINADO
+outubro_25;A22;12.0;MAGDA MULTIMARCAS;5760.0;5760.0;SERRA;Moda e Vestuário;;0.0;False;RECORRENTE;ELIANE;True;False;PIX COM 5% DE DESCONTO;ASSINADO
+outubro_25;A27;12.0;BIA MAGIA;5760.0;5760.0;COLATINA;Moda e Vestuário;;0.0;False;NOVO;ELIANE;False;True;10% DE ENTRADA E O RESTANTE PARCELADO EM ATÉ 6X SEM JUROS ( Entrada 30/08);ASSINADO
+outubro_25;A30;12.0;VILA DREAMS;5760.0;5760.0;SERRA;Moda e Vestuário;RECORRENTE/Novo;0.0;False;NOVO;ELIANE;True;False;PIX COM 5% DE DESCONTO;ASSINADO
+outubro_25;C02;16.0;LOLAQUETTA BOUTIQUE;7680.0;7680.0;SERRA;Moda e Vestuário;RECORRENTE;0.0;False;RECORRENTE;ELIANE;False;True;10%  E DIFERENÇA EM 6X 10/10;ASSINADO
+outubro_25;C20;16.0;LARISSA MAZZONI;7680.0;7680.0;GOVERNADOR VALADARES;Moda e Vestuário;;0.0;False;RECORRENTE;ELIANE;False;True;10% de sinal até e pagar o Restante em 6x 19/10;ASSINADO
+outubro_25;C29;16.0;SPORT BISS;7008.0;7008.0;VILA VELHA;Moda e Vestuário;;0.0;False;;ELIANE;False;True;10% DE ENTRADAO RESTANTE 10/09 EM 6X;ASSINADO
+outubro_25;C52;16.0;VERSATIL MODA MULTIMARCAS;7680.0;7680.0;SERRA;Moda e Vestuário;;0.0;False;NOVO;ELIANE;False;True;10% de entrada diferença parcelado em 6X( passar cartão dia 10/09);ASSINADO
+outubro_25;D01;18.0;LIFE CLOSET;8640.0;8640.0;MANTENARTINS;Moda e Vestuário;;0.0;False;RECORRENTE;ELIANE;False;True;10% de entrada e diferença em 6x (pagamento di 30/08);ASSINADO
+outubro_25;E05;20.0;ROUPA BONITA;9120.0;9600.0;VITORIA;Moda e Vestuário;;0.0;False;RECORRENTE;PRISCILA;False;True;Sinal de 10% até 23/05 e o restante em 6x no cartão até 30/07;ASSINADO
+outubro_25;E15;20.0;OFELIA MULTIMARCAS;9120.0;9600.0;SERRA;Moda e Vestuário;;0.0;False;RECORRENTE;PRISCILA;False;True;Sinal de 10% até 23/05 e o restante em 6x no cartão até 30/07;ASSINADO
+outubro_25;E24 ;20.0;MAVI STORE;9120.0;9600.0;SERRA;Moda e Vestuário;;0.0;False;RECORRENTE;PRISCILA;False;False;10% de sinal e o restante até 30/07;ASSINADO
+outubro_25;EX31;16.0;USE TY;10016.0;10016.0;VITORIA;Moda e Vestuário;;0.0;False;NOVO;ELIANE;False;True;10% DE ENTRADA DIFERENÇA EM 6x PAGAMENTO 30/08;ASSINADO
+outubro_25;H22 (C34-C42);32.0;FOLIA CHIC;15360.0;15360.0;PETROPOLIS;Moda e Vestuário;RECORRENTE;0.0;False;RECORRENTE;PRISCILA;False;False;10% de sinal e o restante até 30/07;ASSINADO
+outubro_25;K02;24.0;NEW GRIFF STORES;10512.0;10512.0;VILA VELHA;Moda e Vestuário;;0.0;False;RECORRENTE;PRISCILA;False;False;10% de sinal até 23/05 e o restante até 07/08;ASSINADO
+outubro_25;F03;25.0;LISS LARA;7200.0;12000.0;VITORIA;Moda e Vestuário;;0.0;False;RECORRENTE;ELIANE;False;True;10% de entrada diferença 20/10;ASSINADO
+outubro_25;P01;16.0;VIDA BELLA;7712.0;7712.0;VILA VELHA;Moda e Vestuário;;0.0;False;RECORRENTE;PRISCILA;False;True;10% de sinal até 23/05 e o restante em 6x no cartão até 10/09;ASSINADO
+outubro_25;G04;30.0;Patricia Lenzi Multimarcas;10000.0;14400.0;PRAIA DA COSTA;Moda e Vestuário;;0.0;False;NOVO;ELIANE;False;True;PARCELADO EM 10x;ASSINADO
+outubro_25;H14;12.0;ANEXO MULTIMARCAS;5760.0;5760.0;SERRA;Moda e Vestuário;;0.0;False;NOVO;ELIANE;False;False;;ASSINADO
+outubro_25;K01;24.0;BALOO BABY KIDS TEENS;11520.0;11520.0;VITORIA;Moda e Vestuário;;0.0;False;RECORRENTE;ELIANE;False;True;10% de entrada, diferença em 6X ( entrada dia 20/08 enviar link da diferença);ASSINADO
+outubro_25;C05;16.0;UNIVERSO MASCULINO;7296.0;7680.0;NÃO INFORMADA;Moda e Vestuário;;0.0;False;RECORRENTE;PRISCILA;False;False;10% de sinal até 23/05 e o restante até 30/07;ASSINADO
+outubro_25;EX06 ;;HIGH (Meu Exagerado);0.0;0.0;NÃO INFORMADA;Moda e Vestuário;;0.0;False;RECORRENTE;NÃO INFORMADO;False;False;;ASSINADO
+outubro_25;H11 (A04-A05);24.0;TOCA STORE ;10512.0;10512.0;VILA VELHA;Moda e Vestuário;;0.0;False;RECORRENTE;PRISCILA;False;False;10% de sinal até 23/05 e o restante até 30/07;ASSINADO
+outubro_25;EX15;32.0;REFÚGIO MULTIMARCA;20032.0;20032.0;LINHARES;Moda e Vestuário;;0.0;False;RECORRENTE;ELIANE;False;True;10% de sinal dia 23/05 e o restante em 10x no cartão até 31/08;ASSINADO
+outubro_25;EX26 + EX27 (EX26);32.0;KINGS SNEAKERS;19030.0;20032.0;VILA VELHA;Moda e Vestuário;;0.0;False;RECORRENTE;PRISCILA;False;True;10% de entrada ( pago) diferença em 6x ( Enviar link de pagamento);ASSINADO
+outubro_25;EX28;16.0;KINGS SNEAKERS;10016.0;10016.0;VILA VELHA;Moda e Vestuário;;0.0;False;RECORRENTE;ELIANE;False;True;10% de sinal dia 23/05 e o restante em 6x no cartão até 31/08;ASSINADO
+outubro_25;B02;15.0;LIVRE ARBíTRiO;7200.0;7200.0;VILA VELHA;Moda e Vestuário;;0.0;False;RECORRENTE;PRISCILA;True;False;Pagamento total no pix até 30/09;ASSINADO
+outubro_25;C09;16.0;CONIO;7296.0;7680.0;SERRA;Moda e Vestuário;;0.0;False;RECORRENTE;PRISCILA;False;False;10% de sinal até 23/05 e o restante até 20/07;ASSINADO
+outubro_25;C13;16.0;LOJA CANAL ;7680.0;7680.0;VITORIA;Moda e Vestuário;;0.0;False;RECORRENTE;ELIANE;False;True;10X FALTA CONFIRMAR AS DAS PARA ENVIA AO FINANCEIRO;ASSINADO
+outubro_25;EX10 ;30.0;MOUNTAIN;17850.0;18780.0;ITARANA;Moda e Vestuário;;0.0;False;RECORRENTE;PRISCILA;False;False;10% de sinal até 23/05 e o restante até 30/07;ASSINADO
+outubro_25;EX13;12.0;FOR MAN;7136.4;7512.0;NÃO INFORMADA;Moda e Vestuário;;0.0;False;RECORRENTE;PRISCILA;False;False;10% de sinal até 23/05 e o restante até 30/07;ASSINADO
+outubro_25;EX32;16.0;HACK MULTIMARCAS;10016.0;10016.0;VILA VELHA;Moda e Vestuário;;0.0;False;RECORRENTE;ELIANE;False;True;10% de entrada, diferença em 6X ( entrada dia 20/08 enviar link da diferença);ASSINADO
+outubro_25;G06;30.0;PETTER SATLHER SHOW ROOM;13140.0;13140.0;SERRA;Moda e Vestuário;;0.0;False;RECORRENTE;PRISCILA;False;True;10% de entrada até 23/05 e o restante em 6x no cartão até 30/07;ASSINADO
+outubro_25;G08;30.0;GM USE OFICIAL;13680.0;14400.0;MARATAIZES;Moda e Vestuário;;0.0;False;RECORRENTE;PRISCILA;False;True;10% de entrada até 23/05 e o restante em 6x no cartão até 25/07;ASSINADO
+outubro_25;H20 (C14+C28);32.0;LOJA CANAL ;15360.0;15360.0;VITORIA;Moda e Vestuário;;0.0;False;RECORRENTE;ELIANE;False;True;10% de entrada, diferença em 6X;ASSINADO
+outubro_25;H29;16.0;PONTAL STORE;10016.0;10016.0;ALFREDO CHAVES;Moda e Vestuário;;0.0;False;RECORRENTE;ELIANE;False;True;10% de entrada diferença no cartão(30/09);ASSINADO
+outubro_25;K03;24.0;SNAP BOARD ;10944.0;11520.0;SERRA;Moda e Vestuário;;0.0;False;RECORRENTE;PRISCILA;False;False;10% de sinal e o restante até 30/07;ASSINADO
+outubro_25;H04;45.0;EVIDENCE;21600.0;21600.0;SANTA MARIA DE JETIBA;Moda e Vestuário;;0.0;False;RECORRENTE;ELIANE;False;True;10% de entrada diferença em 6X  20/10;ASSINADO
+outubro_25;H42;18.0;EVIDENCE;8640.0;8640.0;SANTA MARIA DE JETIBA;Moda e Vestuário;;0.0;False;RECORRENTE;ELIANE;False;True;10% de entrada diferença em 6X  20/10;ASSINADO
+outubro_25;H19 (C07-C08);32.0;LABELLA CALÇADOS;14592.0;15360.0;IUNA;Moda e Vestuário;;0.0;False;RECORRENTE;PRISCILA;False;True;10% de entrada até 23/05 e o restante até 30/07;ASSINADO
+outubro_25;H32;20.0;ARCA DE NOE;9600.0;9600.0;MIMOSO DO SUL;Moda e Vestuário;;0.0;False;NOVO;ELIANE;False;True;10% de entrada, diferença em 6X 30/10;ASSINADO
+outubro_25;H18;12.0; PURA VIDA BRASIL;5760.0;5760.0;VILA VELHA;Outros;;0.0;False;RECORRENTE;ELIANE;False;True;10% de entrada dia 08/10 diferença parcelado em 10X;ASSINADO
+outubro_25;B03;15.0;APOLO EYEWEAR;6696.0;6696.0;NÃO INFORMADA;Acessórios e Joias;;0.0;False;RECORRENTE;PRISCILA;False;True;10% de sinal e o restante parcelado em 6x no dia 30/07;ASSINADO
+outubro_25;EX14 + EX24 (EX14);32.0;OTICAS DINIZ  ;20032.0;20032.0;CM COMERCIO DE PRODUTOS OPTICOS EIRELI;Acessórios e Joias;;0.0;False;RECORRENTE;ELIANE;False;True;10% DE ENTRADA DIFERENÇA EM 6X ( 30/08);ASSINADO
+outubro_25;Q01 ;6.0;AGRESSIVE OCULOS (EYEWEAR);4993.2;5256.0;CARIACICA;Acessórios e Joias;;0.0;False;RECORRENTE;PRISCILA;False;True;10% de sinal até 23/05 e o restante em 6x no cartão até 30/09;ASSINADO
+outubro_25;H02;35.0;ARRIVATA;15960.0;16800.0;VITORIA;Outros;Novo;0.0;False;RECORRENTE;PRISCILA;False;True;10% de sinal até 23/05 e o restante em 6x no cartão até 30/07;ASSINADO
+outubro_25;EX34;16.0;PAPEL E CIA;9515.2;10016.0;VITORIA;Outros;;0.0;False;RECORRENTE;PRISCILA;False;True;10% de sinal e o restante em 6x no cartão dia 20/07;ASSINADO
+outubro_25;P19;24.0;FRAGRANCE IMPORT;11568.0;11568.0;VILA VELHA;Beleza e Saúde;;0.0;False;RECORRENTE;PRISCILA;False;True;10% de sinal até 23/05 e o restante em 6x no cartão até 20/07;ASSINADO
+outubro_25;B09;15.0;LOHAN PERFUMES;7200.0;7200.0;SERRA;Beleza e Saúde;;0.0;False;RECORRENTE;PRISCILA;False;True;10% de sinal até 23/05 e o restante em 6x no cartão até o dia 30/07;ASSINADO
+outubro_25;A10;12.0;JÔ PIJAMAS;5472.0;5760.0;ITAPEMIRIM;Moda e Vestuário;;0.0;False;RECORRENTE;PRISCILA;False;True;10% de sinal até 23/05 e o restante no cartão em 6x até 15/07;ASSINADO
+outubro_25;H16 (A07-A08);24.0;APPAREL PLUG;11520.0;11520.0;SERRA;Outros;RECORRENTE;0.0;False;RECORRENTE;PRISCILA;False;True;10% de entrada até 23/05 e o restante até 20/09;ASSINADO
+outubro_25;EX01  ;12.0;BUTIQUE BELLA;7136.4;7512.0;VILA VELHA;Outros;;0.0;False;RECORRENTE;PRISCILA;False;True;Sinal de 10% até 23/05 e o restante em 6x no cartão até 30/09;ASSINADO
+outubro_25;EX35 - EX36 (EX35);32.0;ASTERIX SUPLEMENTOS;17358.4;18272.0;VITORIA;Beleza e Saúde;;0.0;False;RECORRENTE;PRISCILA;False;True;10% de sinal e o restante em 6x no cartão dia 20/07;ASSINADO
+outubro_25;C50;16.0;MESTRE DOS SUPLEMENTOS;7296.0;7680.0;VITORIA;Beleza e Saúde;;0.0;False;RECORRENTE;PRISCILA;False;True;Sinal de 10% até 23/05 e o restante em 6x no cartão até 15/07;ASSINADO
+outubro_25;P20 ;20.0;EMOBI cOM JURICO;10560.0;10560.0;JARDIM CAMBURI;Esporte e Lazer;;0.0;False;RECORRENTE;ELIANE;False;True;10% de entrada e a diferença em 6x;ASSINADO
